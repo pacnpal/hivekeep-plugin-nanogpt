@@ -1,0 +1,6407 @@
+[
+  {
+    "id": "post_invitations_create",
+    "method": "POST",
+    "path": "/api/invitations/create",
+    "origin": "web",
+    "auth": "apiKey",
+    "group": "account",
+    "description": "Create an invitation or referral link with an optional credit amount.",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [
+      "application/json"
+    ],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_invitations_create"
+  },
+  {
+    "id": "get_user_model_visibility",
+    "method": "GET",
+    "path": "/api/user/model-visibility",
+    "origin": "web",
+    "auth": "session",
+    "group": "account",
+    "description": "Read saved visible models and categories",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/personalized-models",
+    "pathParams": [],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "get_user_model_visibility"
+  },
+  {
+    "id": "post_user_model_visibility",
+    "method": "POST",
+    "path": "/api/user/model-visibility",
+    "origin": "web",
+    "auth": "session",
+    "group": "account",
+    "description": "Update saved visible models and categories",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/personalized-models",
+    "pathParams": [],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "post_user_model_visibility"
+  },
+  {
+    "id": "delete_user_provider_keys",
+    "method": "DELETE",
+    "path": "/api/user/provider-keys",
+    "origin": "web",
+    "auth": "apiKey",
+    "group": "account",
+    "description": "Delete a saved BYOK provider key",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/miscellaneous/byok",
+    "notes": "Adding/replacing keys requires owner browser login. API-key PATCH supports only apiKeyByokMode or exclusive fields; POST with an API key returns owner_login_required.",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "delete_user_provider_keys"
+  },
+  {
+    "id": "get_user_provider_keys",
+    "method": "GET",
+    "path": "/api/user/provider-keys",
+    "origin": "web",
+    "auth": "apiKey",
+    "group": "account",
+    "description": "List masked saved BYOK metadata and routing defaults",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/miscellaneous/byok",
+    "notes": "Adding/replacing keys requires owner browser login. API-key PATCH supports only apiKeyByokMode or exclusive fields; POST with an API key returns owner_login_required.",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_user_provider_keys"
+  },
+  {
+    "id": "patch_user_provider_keys",
+    "method": "PATCH",
+    "path": "/api/user/provider-keys",
+    "origin": "web",
+    "auth": "apiKey",
+    "group": "account",
+    "description": "Update BYOK routing settings only",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/miscellaneous/byok",
+    "notes": "Adding/replacing keys requires owner browser login. API-key PATCH supports only apiKeyByokMode or exclusive fields; POST with an API key returns owner_login_required.",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "patch_user_provider_keys"
+  },
+  {
+    "id": "post_user_provider_keys",
+    "method": "POST",
+    "path": "/api/user/provider-keys",
+    "origin": "web",
+    "auth": "session",
+    "group": "account",
+    "description": "Add or replace a BYOK key after owner login",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/miscellaneous/byok",
+    "notes": "Owner reauthentication may be required; a session cookie alone cannot bypass owner confirmation.",
+    "pathParams": [],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "post_user_provider_keys"
+  },
+  {
+    "id": "patch_user_provider_keys_session",
+    "method": "PATCH",
+    "path": "/api/user/provider-keys/session",
+    "origin": "web",
+    "auth": "session",
+    "group": "account",
+    "description": "Set per-key BYOK defaults from signed-in session",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/miscellaneous/byok",
+    "notes": "Owner reauthentication may be required; a session cookie alone cannot bypass owner confirmation.",
+    "pathParams": [],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "patch_user_provider_keys_session"
+  },
+  {
+    "id": "delete_user_provider_preferences",
+    "method": "DELETE",
+    "path": "/api/user/provider-preferences",
+    "origin": "web",
+    "auth": "apiKey",
+    "group": "account",
+    "description": "Clear saved provider preferences for the current user session",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [],
+    "optionalAuth": false,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "delete_user_provider_preferences"
+  },
+  {
+    "id": "get_user_provider_preferences",
+    "method": "GET",
+    "path": "/api/user/provider-preferences",
+    "origin": "web",
+    "auth": "apiKey",
+    "group": "account",
+    "description": "Fetch saved provider preferences for the current user session",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_user_provider_preferences"
+  },
+  {
+    "id": "patch_user_provider_preferences",
+    "method": "PATCH",
+    "path": "/api/user/provider-preferences",
+    "origin": "web",
+    "auth": "apiKey",
+    "group": "account",
+    "description": "Update provider preferences for the current user session",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [
+      "application/json"
+    ],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "patch_user_provider_preferences"
+  },
+  {
+    "id": "get_user_voice_ids",
+    "method": "GET",
+    "path": "/api/user/voice-ids",
+    "origin": "web",
+    "auth": "session",
+    "group": "account",
+    "description": "List saved MiniMax voice IDs",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/voice-cloning",
+    "pathParams": [],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "get_user_voice_ids"
+  },
+  {
+    "id": "post_user_voice_ids",
+    "method": "POST",
+    "path": "/api/user/voice-ids",
+    "origin": "web",
+    "auth": "session",
+    "group": "account",
+    "description": "Save a MiniMax voice ID",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/voice-cloning",
+    "pathParams": [],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "post_user_voice_ids"
+  },
+  {
+    "id": "post_transcribe",
+    "method": "POST",
+    "path": "/api/transcribe",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "audio",
+    "description": "Transcribe audio (and supported video formats) into text using speech recognition models. Supports multiple languages, diarization (model-dependent), and various formats. Most mode",
+    "request": "multipart",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [
+      "multipart/form-data",
+      "application/json"
+    ],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_transcribe"
+  },
+  {
+    "id": "post_transcribe_status",
+    "method": "POST",
+    "path": "/api/transcribe/status",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "audio",
+    "description": "Check the status of an asynchronous transcription job (Elevenlabs-STT). Poll this endpoint to get the transcription results when the job is completed.",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [
+      "application/json"
+    ],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_transcribe_status"
+  },
+  {
+    "id": "post_tts",
+    "method": "POST",
+    "path": "/api/tts",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "audio",
+    "description": "Convert text into natural-sounding speech using various TTS models from different providers. Supports multiple languages, voices, and customization options including speed control,",
+    "request": "json",
+    "response": "binary",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [
+      "application/json"
+    ],
+    "responseContentTypes": [
+      "application/json",
+      "audio/mpeg",
+      "audio/wav",
+      "audio/opus",
+      "audio/aac",
+      "audio/flac"
+    ],
+    "optionalAuth": false,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_tts"
+  },
+  {
+    "id": "get_tts_status",
+    "method": "GET",
+    "path": "/api/tts/status",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "audio",
+    "description": "Poll native asynchronous speech synthesis",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/tts-status",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_tts_status"
+  },
+  {
+    "id": "get_v1_audio_models",
+    "method": "GET",
+    "path": "/api/v1/audio-models",
+    "origin": "api",
+    "auth": "none",
+    "group": "audio",
+    "description": "List speech, transcription, and music model capabilities",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/audio-models",
+    "optionalAuth": true,
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "get_v1_audio_models"
+  },
+  {
+    "id": "post_v1_audio_speech",
+    "method": "POST",
+    "path": "/api/v1/audio/speech",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "audio",
+    "description": "Synthesize speech or music; returns buffered or progressively streamed binary audio",
+    "request": "json",
+    "response": "binary",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/speech",
+    "supportsStream": true,
+    "responseContentTypes": [
+      "audio/mpeg",
+      "audio/wav",
+      "audio/opus",
+      "audio/aac",
+      "audio/flac",
+      "application/octet-stream"
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_audio_speech"
+  },
+  {
+    "id": "post_v1_audio_transcriptions",
+    "method": "POST",
+    "path": "/api/v1/audio/transcriptions",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "audio",
+    "description": "Transcribe audio; JSON URL or multipart file upload",
+    "request": "multipart",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/audio-transcriptions",
+    "notes": "A 202 ElevenLabs job must be polled through POST /api/transcribe/status with its ticket fields.",
+    "requestContentTypes": [
+      "multipart/form-data",
+      "application/json"
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_audio_transcriptions"
+  },
+  {
+    "id": "get_well_known_oauth_authorization_server",
+    "method": "GET",
+    "path": "/.well-known/oauth-authorization-server",
+    "origin": "web",
+    "auth": "none",
+    "group": "auth",
+    "description": "Discover NanoGPT OAuth authorization server metadata",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/miscellaneous/oauth-pkce",
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "get_well_known_oauth_authorization_server"
+  },
+  {
+    "id": "get_well_known_oauth_protected_resource",
+    "method": "GET",
+    "path": "/.well-known/oauth-protected-resource",
+    "origin": "web",
+    "auth": "none",
+    "group": "auth",
+    "description": "Discover OAuth protected resource metadata",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/miscellaneous/oauth-pkce",
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "get_well_known_oauth_protected_resource"
+  },
+  {
+    "id": "post_cli_login_poll",
+    "method": "POST",
+    "path": "/api/cli-login/poll",
+    "origin": "web",
+    "auth": "none",
+    "group": "auth",
+    "description": "Poll user-approved device login for an API key",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/integrations/cli-login",
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "post_cli_login_poll"
+  },
+  {
+    "id": "post_cli_login_start",
+    "method": "POST",
+    "path": "/api/cli-login/start",
+    "origin": "web",
+    "auth": "none",
+    "group": "auth",
+    "description": "Start a device login flow",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/integrations/cli-login",
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "post_cli_login_start"
+  },
+  {
+    "id": "post_v1_auth_keys",
+    "method": "POST",
+    "path": "/api/v1/auth/keys",
+    "origin": "web",
+    "auth": "none",
+    "group": "auth",
+    "description": "Exchange shortcut PKCE authorization code for an app API key",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/miscellaneous/oauth-pkce",
+    "requestContentTypes": [
+      "application/json",
+      "application/x-www-form-urlencoded"
+    ],
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "post_v1_auth_keys"
+  },
+  {
+    "id": "post_v1_auth_keys_code",
+    "method": "POST",
+    "path": "/api/v1/auth/keys/code",
+    "origin": "web",
+    "auth": "apiKey",
+    "group": "auth",
+    "description": "Create a downstream key handoff code from an eligible source API key",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/miscellaneous/oauth-pkce",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_auth_keys_code"
+  },
+  {
+    "id": "get_auth",
+    "method": "GET",
+    "path": "/auth",
+    "origin": "web",
+    "auth": "none",
+    "group": "auth",
+    "description": "Open shortcut PKCE consent page",
+    "request": "none",
+    "response": "text",
+    "source": "https://docs.nano-gpt.com/api-reference/miscellaneous/oauth-pkce",
+    "notes": "Interactive browser consent is required. Use the URL with PKCE parameters; a backend API call cannot grant consent.",
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "get_auth"
+  },
+  {
+    "id": "get_auth_md",
+    "method": "GET",
+    "path": "/auth.md",
+    "origin": "web",
+    "auth": "none",
+    "group": "auth",
+    "description": "Machine-facing OAuth authentication guide",
+    "request": "none",
+    "response": "text",
+    "source": "https://docs.nano-gpt.com/api-reference/miscellaneous/oauth-pkce",
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "get_auth_md"
+  },
+  {
+    "id": "get_oauth_authorize",
+    "method": "GET",
+    "path": "/oauth/authorize",
+    "origin": "web",
+    "auth": "none",
+    "group": "auth",
+    "description": "Open standard OAuth consent page",
+    "request": "none",
+    "response": "text",
+    "source": "https://docs.nano-gpt.com/api-reference/miscellaneous/oauth-pkce",
+    "notes": "Interactive browser consent is required. Use the URL with PKCE parameters; a backend API call cannot grant consent.",
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "get_oauth_authorize"
+  },
+  {
+    "id": "post_oauth_register",
+    "method": "POST",
+    "path": "/oauth/register",
+    "origin": "web",
+    "auth": "none",
+    "group": "auth",
+    "description": "Register a public OAuth client",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/miscellaneous/oauth-pkce",
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "post_oauth_register"
+  },
+  {
+    "id": "post_oauth_token",
+    "method": "POST",
+    "path": "/oauth/token",
+    "origin": "web",
+    "auth": "none",
+    "group": "auth",
+    "description": "Exchange OAuth authorization code and PKCE verifier",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/miscellaneous/oauth-pkce",
+    "requestContentTypes": [
+      "application/json",
+      "application/x-www-form-urlencoded"
+    ],
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "post_oauth_token"
+  },
+  {
+    "id": "get_v1_batches",
+    "method": "GET",
+    "path": "/api/v1/batches",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "batches",
+    "description": "List batches",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/batches",
+    "sources": [
+      "https://docs.nano-gpt.com/api-reference/openapi.json",
+      "https://docs.nano-gpt.com/api-reference/endpoint/batches"
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_batches"
+  },
+  {
+    "id": "post_v1_batches",
+    "method": "POST",
+    "path": "/api/v1/batches",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "batches",
+    "description": "Create a batch",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/batches",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_batches"
+  },
+  {
+    "id": "delete_v1_batches_batch_id",
+    "method": "DELETE",
+    "path": "/api/v1/batches/{batch_id}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "batches",
+    "description": "Delete a finished file-backed batch",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/batches",
+    "pathParams": [
+      "batch_id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "delete_v1_batches_batch_id"
+  },
+  {
+    "id": "get_v1_batches_batch_id",
+    "method": "GET",
+    "path": "/api/v1/batches/{batch_id}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "batches",
+    "description": "Read a batch status",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/batches",
+    "pathParams": [
+      "batch_id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_batches_batch_id"
+  },
+  {
+    "id": "post_v1_batches_batch_id_cancel",
+    "method": "POST",
+    "path": "/api/v1/batches/{batch_id}/cancel",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "batches",
+    "description": "Cancel a batch",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/batches",
+    "pathParams": [
+      "batch_id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_batches_batch_id_cancel"
+  },
+  {
+    "id": "get_v1_character_models",
+    "method": "GET",
+    "path": "/api/v1/character-models",
+    "origin": "api",
+    "auth": "none",
+    "group": "characters",
+    "description": "List character-compatible model recommendations",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/character-models",
+    "optionalAuth": true,
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "get_v1_character_models"
+  },
+  {
+    "id": "get_v1_characters",
+    "method": "GET",
+    "path": "/api/v1/characters",
+    "origin": "api",
+    "auth": "none",
+    "group": "characters",
+    "description": "List public characters",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/characters",
+    "optionalAuth": true,
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "get_v1_characters"
+  },
+  {
+    "id": "post_v1_characters",
+    "method": "POST",
+    "path": "/api/v1/characters",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "characters",
+    "description": "Create a character",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/characters",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_characters"
+  },
+  {
+    "id": "get_v1_characters_mine",
+    "method": "GET",
+    "path": "/api/v1/characters/mine",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "characters",
+    "description": "List owned characters",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/characters",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_characters_mine"
+  },
+  {
+    "id": "delete_v1_characters_idOrSlug",
+    "method": "DELETE",
+    "path": "/api/v1/characters/{idOrSlug}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "characters",
+    "description": "Delete an owned character",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/characters",
+    "pathParams": [
+      "idOrSlug"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "delete_v1_characters_idorslug"
+  },
+  {
+    "id": "get_v1_characters_idOrSlug",
+    "method": "GET",
+    "path": "/api/v1/characters/{idOrSlug}",
+    "origin": "api",
+    "auth": "none",
+    "group": "characters",
+    "description": "Read public or owned character",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/characters",
+    "optionalAuth": true,
+    "pathParams": [
+      "idOrSlug"
+    ],
+    "authHeaders": [],
+    "toolName": "get_v1_characters_idorslug"
+  },
+  {
+    "id": "patch_v1_characters_idOrSlug",
+    "method": "PATCH",
+    "path": "/api/v1/characters/{idOrSlug}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "characters",
+    "description": "Update an owned character",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/characters",
+    "pathParams": [
+      "idOrSlug"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "patch_v1_characters_idorslug"
+  },
+  {
+    "id": "post_v1_characters_idOrSlug_report",
+    "method": "POST",
+    "path": "/api/v1/characters/{idOrSlug}/report",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "characters",
+    "description": "Report a character",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/characters",
+    "pathParams": [
+      "idOrSlug"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_characters_idorslug_report"
+  },
+  {
+    "id": "put_v1_characters_idOrSlug_review",
+    "method": "PUT",
+    "path": "/api/v1/characters/{idOrSlug}/review",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "characters",
+    "description": "Write or replace a character review",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/characters",
+    "pathParams": [
+      "idOrSlug"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "put_v1_characters_idorslug_review"
+  },
+  {
+    "id": "post_subscription_v1_chat_completions",
+    "method": "POST",
+    "path": "/api/subscription/v1/chat/completions",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "chat",
+    "description": "Chat completions subscription routing alias; key billing policy still controls fallback",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/chat-completion",
+    "supportsStream": true,
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_subscription_v1_chat_completions"
+  },
+  {
+    "id": "post_talk_to_gpt",
+    "method": "POST",
+    "path": "/api/talk-to-gpt",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "chat",
+    "description": "Legacy endpoint for chat interactions with the GPT model",
+    "request": "json",
+    "response": "text",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [
+      "application/json"
+    ],
+    "responseContentTypes": [
+      "text/plain"
+    ],
+    "optionalAuth": false,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_talk_to_gpt"
+  },
+  {
+    "id": "post_v1_chat_completions",
+    "method": "POST",
+    "path": "/api/v1/chat/completions",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "chat",
+    "description": "Creates a chat completion for the provided messages. The NanoGPT Advisor extension is available for non-streaming, platform-billed pay-as-you-go API-key requests that do not use cl",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [
+      "application/json"
+    ],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": true,
+    "parameters": [
+      {
+        "name": "X-Provider",
+        "in": "header",
+        "description": "Optional explicit provider override for supported open-source models (case-insensitive). Explicit provider selection is billed pay-as-you-go at the selected provider's price, including provider-selection markup; for subscription users it bypasses subscription coverage for that request.",
+        "required": false,
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "X-Billing-Mode",
+        "in": "header",
+        "description": "Optional billing override to force pay-as-you-go without an explicit provider, or to apply saved provider preferences to subscription-included traffic (e.g., paygo). Header name is case-insensitive.",
+        "required": false,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "supportsStream": true,
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_chat_completions"
+  },
+  {
+    "id": "post_v1_completions",
+    "method": "POST",
+    "path": "/api/v1/completions",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "chat",
+    "description": "Creates a completion for the provided prompt. This endpoint is available on a best-effort basis for legacy compatibility, and performance may be less consistent than /v1/chat/compl",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [
+      "application/json"
+    ],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "X-Provider",
+        "in": "header",
+        "description": "Optional explicit provider override for supported open-source models (case-insensitive). Explicit provider selection is billed pay-as-you-go at the selected provider's price, including provider-selection markup; for subscription users it bypasses subscription coverage for that request.",
+        "required": false,
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "X-Billing-Mode",
+        "in": "header",
+        "description": "Optional billing override to force pay-as-you-go without an explicit provider, or to apply saved provider preferences to subscription-included traffic (e.g., paygo). Header name is case-insensitive.",
+        "required": false,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "supportsStream": true,
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_completions"
+  },
+  {
+    "id": "post_v1legacy_chat_completions",
+    "method": "POST",
+    "path": "/api/v1legacy/chat/completions",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "chat",
+    "description": "Chat completions with legacy reasoning_content field",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/chat-completion",
+    "supportsStream": true,
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1legacy_chat_completions"
+  },
+  {
+    "id": "post_v1thinking_chat_completions",
+    "method": "POST",
+    "path": "/api/v1thinking/chat/completions",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "chat",
+    "description": "Chat completions with reasoning in the normal content stream",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/chat-completion",
+    "supportsStream": true,
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1thinking_chat_completions"
+  },
+  {
+    "id": "post_scrape_urls",
+    "method": "POST",
+    "path": "/api/scrape-urls",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "url.scrape",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "sources": [
+      "https://docs.nano-gpt.com/api-reference/openapi.json",
+      "https://docs.nano-gpt.com/api-reference/endpoint/data-api"
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_scrape_urls"
+  },
+  {
+    "id": "get_v1_data",
+    "method": "GET",
+    "path": "/api/v1/data",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "Discover Data API endpoints",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_data"
+  },
+  {
+    "id": "post_v1_data",
+    "method": "POST",
+    "path": "/api/v1/data",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "Dispatch a Data API operation by endpoint ID",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_data"
+  },
+  {
+    "id": "get_v1_data_endpoints",
+    "method": "GET",
+    "path": "/api/v1/data/endpoints",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "Alias for Data API discovery",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_data_endpoints"
+  },
+  {
+    "id": "get_v1_data_firecrawl",
+    "method": "GET",
+    "path": "/api/v1/data/firecrawl",
+    "origin": "api",
+    "auth": "none",
+    "group": "data",
+    "description": "Public endpoint metadata for firecrawl",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "optionalAuth": true,
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "get_v1_data_firecrawl"
+  },
+  {
+    "id": "post_v1_data_firecrawl",
+    "method": "POST",
+    "path": "/api/v1/data/firecrawl",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "firecrawl",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_data_firecrawl"
+  },
+  {
+    "id": "get_v1_data_hunter_combined_find",
+    "method": "GET",
+    "path": "/api/v1/data/hunter/combined/find",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.combined_enrichment",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_data_hunter_combined_find"
+  },
+  {
+    "id": "post_v1_data_hunter_combined_find",
+    "method": "POST",
+    "path": "/api/v1/data/hunter/combined/find",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.combined_enrichment",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_data_hunter_combined_find"
+  },
+  {
+    "id": "get_v1_data_hunter_companies_find",
+    "method": "GET",
+    "path": "/api/v1/data/hunter/companies/find",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.company_enrichment",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_data_hunter_companies_find"
+  },
+  {
+    "id": "post_v1_data_hunter_companies_find",
+    "method": "POST",
+    "path": "/api/v1/data/hunter/companies/find",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.company_enrichment",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_data_hunter_companies_find"
+  },
+  {
+    "id": "get_v1_data_hunter_discover",
+    "method": "GET",
+    "path": "/api/v1/data/hunter/discover",
+    "origin": "api",
+    "auth": "none",
+    "group": "data",
+    "description": "Public endpoint metadata for hunter.discover",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "optionalAuth": true,
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "get_v1_data_hunter_discover"
+  },
+  {
+    "id": "post_v1_data_hunter_discover",
+    "method": "POST",
+    "path": "/api/v1/data/hunter/discover",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.discover",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_data_hunter_discover"
+  },
+  {
+    "id": "get_v1_data_hunter_domain_search",
+    "method": "GET",
+    "path": "/api/v1/data/hunter/domain-search",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.domain_search",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_data_hunter_domain_search"
+  },
+  {
+    "id": "post_v1_data_hunter_domain_search",
+    "method": "POST",
+    "path": "/api/v1/data/hunter/domain-search",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.domain_search",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_data_hunter_domain_search"
+  },
+  {
+    "id": "get_v1_data_hunter_email_count",
+    "method": "GET",
+    "path": "/api/v1/data/hunter/email-count",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.email_count",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_data_hunter_email_count"
+  },
+  {
+    "id": "post_v1_data_hunter_email_count",
+    "method": "POST",
+    "path": "/api/v1/data/hunter/email-count",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.email_count",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_data_hunter_email_count"
+  },
+  {
+    "id": "get_v1_data_hunter_email_finder",
+    "method": "GET",
+    "path": "/api/v1/data/hunter/email-finder",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.email_finder",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_data_hunter_email_finder"
+  },
+  {
+    "id": "post_v1_data_hunter_email_finder",
+    "method": "POST",
+    "path": "/api/v1/data/hunter/email-finder",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.email_finder",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_data_hunter_email_finder"
+  },
+  {
+    "id": "get_v1_data_hunter_email_verifier",
+    "method": "GET",
+    "path": "/api/v1/data/hunter/email-verifier",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.email_verifier",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_data_hunter_email_verifier"
+  },
+  {
+    "id": "post_v1_data_hunter_email_verifier",
+    "method": "POST",
+    "path": "/api/v1/data/hunter/email-verifier",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.email_verifier",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_data_hunter_email_verifier"
+  },
+  {
+    "id": "get_v1_data_hunter_people_find",
+    "method": "GET",
+    "path": "/api/v1/data/hunter/people/find",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.person_enrichment",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_data_hunter_people_find"
+  },
+  {
+    "id": "post_v1_data_hunter_people_find",
+    "method": "POST",
+    "path": "/api/v1/data/hunter/people/find",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.person_enrichment",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_data_hunter_people_find"
+  },
+  {
+    "id": "get_v1_data_hunter_path",
+    "method": "GET",
+    "path": "/api/v1/data/hunter/{path}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "Dynamic X or Hunter data endpoint",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-extraction",
+    "pathEncoding": {
+      "path": "segments"
+    },
+    "pathParams": [
+      "path"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_data_hunter_path"
+  },
+  {
+    "id": "post_v1_data_hunter_path",
+    "method": "POST",
+    "path": "/api/v1/data/hunter/{path}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "Dynamic X or Hunter data endpoint",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-extraction",
+    "pathEncoding": {
+      "path": "segments"
+    },
+    "pathParams": [
+      "path"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_data_hunter_path"
+  },
+  {
+    "id": "get_v1_data_url_scrape",
+    "method": "GET",
+    "path": "/api/v1/data/url/scrape",
+    "origin": "api",
+    "auth": "none",
+    "group": "data",
+    "description": "Public endpoint metadata for url.scrape",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "optionalAuth": true,
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "get_v1_data_url_scrape"
+  },
+  {
+    "id": "post_v1_data_url_scrape",
+    "method": "POST",
+    "path": "/api/v1/data/url/scrape",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "url.scrape",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "sources": [
+      "https://docs.nano-gpt.com/api-reference/openapi.json",
+      "https://docs.nano-gpt.com/api-reference/endpoint/data-api"
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_data_url_scrape"
+  },
+  {
+    "id": "get_v1_data_web_search",
+    "method": "GET",
+    "path": "/api/v1/data/web/search",
+    "origin": "api",
+    "auth": "none",
+    "group": "data",
+    "description": "Public endpoint metadata for web.search",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "optionalAuth": true,
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "get_v1_data_web_search"
+  },
+  {
+    "id": "post_v1_data_web_search",
+    "method": "POST",
+    "path": "/api/v1/data/web/search",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "web.search",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "sources": [
+      "https://docs.nano-gpt.com/api-reference/openapi.json",
+      "https://docs.nano-gpt.com/api-reference/endpoint/data-api"
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_data_web_search"
+  },
+  {
+    "id": "get_v1_data_x",
+    "method": "GET",
+    "path": "/api/v1/data/x",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "x.read",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_data_x"
+  },
+  {
+    "id": "post_v1_data_x",
+    "method": "POST",
+    "path": "/api/v1/data/x",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "x.read",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_data_x"
+  },
+  {
+    "id": "get_v1_data_x_path",
+    "method": "GET",
+    "path": "/api/v1/data/x/{path}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "Dynamic X or Hunter data endpoint",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathEncoding": {
+      "path": "segments"
+    },
+    "pathParams": [
+      "path"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_data_x_path"
+  },
+  {
+    "id": "post_v1_data_x_path",
+    "method": "POST",
+    "path": "/api/v1/data/x/{path}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "Dynamic X or Hunter data endpoint",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathEncoding": {
+      "path": "segments"
+    },
+    "pathParams": [
+      "path"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_data_x_path"
+  },
+  {
+    "id": "post_v1_firecrawl",
+    "method": "POST",
+    "path": "/api/v1/firecrawl",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "firecrawl",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_firecrawl"
+  },
+  {
+    "id": "get_v1_hunter",
+    "method": "GET",
+    "path": "/api/v1/hunter",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "Dynamic X or Hunter data endpoint",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-extraction",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_hunter"
+  },
+  {
+    "id": "post_v1_hunter",
+    "method": "POST",
+    "path": "/api/v1/hunter",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "Dynamic X or Hunter data endpoint",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-extraction",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_hunter"
+  },
+  {
+    "id": "get_v1_hunter_combined_find",
+    "method": "GET",
+    "path": "/api/v1/hunter/combined/find",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.combined_enrichment",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_hunter_combined_find"
+  },
+  {
+    "id": "post_v1_hunter_combined_find",
+    "method": "POST",
+    "path": "/api/v1/hunter/combined/find",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.combined_enrichment",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_hunter_combined_find"
+  },
+  {
+    "id": "get_v1_hunter_companies_find",
+    "method": "GET",
+    "path": "/api/v1/hunter/companies/find",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.company_enrichment",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_hunter_companies_find"
+  },
+  {
+    "id": "post_v1_hunter_companies_find",
+    "method": "POST",
+    "path": "/api/v1/hunter/companies/find",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.company_enrichment",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_hunter_companies_find"
+  },
+  {
+    "id": "post_v1_hunter_discover",
+    "method": "POST",
+    "path": "/api/v1/hunter/discover",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.discover",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_hunter_discover"
+  },
+  {
+    "id": "get_v1_hunter_domain_search",
+    "method": "GET",
+    "path": "/api/v1/hunter/domain-search",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.domain_search",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_hunter_domain_search"
+  },
+  {
+    "id": "post_v1_hunter_domain_search",
+    "method": "POST",
+    "path": "/api/v1/hunter/domain-search",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.domain_search",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_hunter_domain_search"
+  },
+  {
+    "id": "get_v1_hunter_email_count",
+    "method": "GET",
+    "path": "/api/v1/hunter/email-count",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.email_count",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_hunter_email_count"
+  },
+  {
+    "id": "post_v1_hunter_email_count",
+    "method": "POST",
+    "path": "/api/v1/hunter/email-count",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.email_count",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_hunter_email_count"
+  },
+  {
+    "id": "get_v1_hunter_email_finder",
+    "method": "GET",
+    "path": "/api/v1/hunter/email-finder",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.email_finder",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_hunter_email_finder"
+  },
+  {
+    "id": "post_v1_hunter_email_finder",
+    "method": "POST",
+    "path": "/api/v1/hunter/email-finder",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.email_finder",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_hunter_email_finder"
+  },
+  {
+    "id": "get_v1_hunter_email_verifier",
+    "method": "GET",
+    "path": "/api/v1/hunter/email-verifier",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.email_verifier",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_hunter_email_verifier"
+  },
+  {
+    "id": "post_v1_hunter_email_verifier",
+    "method": "POST",
+    "path": "/api/v1/hunter/email-verifier",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.email_verifier",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_hunter_email_verifier"
+  },
+  {
+    "id": "get_v1_hunter_people_find",
+    "method": "GET",
+    "path": "/api/v1/hunter/people/find",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.person_enrichment",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_hunter_people_find"
+  },
+  {
+    "id": "post_v1_hunter_people_find",
+    "method": "POST",
+    "path": "/api/v1/hunter/people/find",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "hunter.person_enrichment",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_hunter_people_find"
+  },
+  {
+    "id": "get_v1_hunter_path",
+    "method": "GET",
+    "path": "/api/v1/hunter/{path}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "Dynamic X or Hunter data endpoint",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-extraction",
+    "pathEncoding": {
+      "path": "segments"
+    },
+    "pathParams": [
+      "path"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_hunter_path"
+  },
+  {
+    "id": "post_v1_hunter_path",
+    "method": "POST",
+    "path": "/api/v1/hunter/{path}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "Dynamic X or Hunter data endpoint",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-extraction",
+    "pathEncoding": {
+      "path": "segments"
+    },
+    "pathParams": [
+      "path"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_hunter_path"
+  },
+  {
+    "id": "get_v1_x",
+    "method": "GET",
+    "path": "/api/v1/x",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "x.read",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_x"
+  },
+  {
+    "id": "post_v1_x",
+    "method": "POST",
+    "path": "/api/v1/x",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "x.read",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_x"
+  },
+  {
+    "id": "get_v1_x_path",
+    "method": "GET",
+    "path": "/api/v1/x/{path}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "Dynamic X or Hunter data endpoint",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathEncoding": {
+      "path": "segments"
+    },
+    "pathParams": [
+      "path"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_x_path"
+  },
+  {
+    "id": "post_v1_x_path",
+    "method": "POST",
+    "path": "/api/v1/x/{path}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "Dynamic X or Hunter data endpoint",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "pathEncoding": {
+      "path": "segments"
+    },
+    "pathParams": [
+      "path"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_x_path"
+  },
+  {
+    "id": "post_web",
+    "method": "POST",
+    "path": "/api/web",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "data",
+    "description": "web.search",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/data-api",
+    "sources": [
+      "https://docs.nano-gpt.com/api-reference/openapi.json",
+      "https://docs.nano-gpt.com/api-reference/endpoint/data-api"
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_web"
+  },
+  {
+    "id": "get_v1_decision_models",
+    "method": "GET",
+    "path": "/api/v1/decision-models",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "decisions",
+    "description": "List decision models, with pricing, `decision_input` and `supported_endpoints`. Same as `GET /v1/models?output_modalities=decisions`, except entries are detailed by default; pass `",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "detailed",
+        "in": "query",
+        "description": "Set to false for IDs only.",
+        "required": false,
+        "schema": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_decision_models"
+  },
+  {
+    "id": "post_v1_decisions",
+    "method": "POST",
+    "path": "/api/v1/decisions",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "decisions",
+    "description": "Create typed decisions with a decision model",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [
+      "application/json"
+    ],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_decisions"
+  },
+  {
+    "id": "post_v1_systemone",
+    "method": "POST",
+    "path": "/api/v1/systemone",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "decisions",
+    "description": "Create a typed decision with the official TypeSafe SDK shape",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [
+      "application/json"
+    ],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_systemone"
+  },
+  {
+    "id": "post_v1_ai_detection",
+    "method": "POST",
+    "path": "/api/v1/ai-detection",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "detection",
+    "description": "Detect AI-generated text or plagiarism",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/ai-detection",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_ai_detection"
+  },
+  {
+    "id": "post_v1_ai_detection_image",
+    "method": "POST",
+    "path": "/api/v1/ai-detection/image",
+    "origin": "web",
+    "auth": "apiKey",
+    "group": "detection",
+    "description": "Detect AI-generated or edited images",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/ai-detection-image",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_ai_detection_image"
+  },
+  {
+    "id": "post_v1_ai_detection_video",
+    "method": "POST",
+    "path": "/api/v1/ai-detection/video",
+    "origin": "web",
+    "auth": "apiKey",
+    "group": "detection",
+    "description": "Detect AI-generated video frame by frame",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/ai-detection-video",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_ai_detection_video"
+  },
+  {
+    "id": "get_v1_embedding_models",
+    "method": "GET",
+    "path": "/api/v1/embedding-models",
+    "origin": "api",
+    "auth": "none",
+    "group": "embeddings",
+    "description": "List all available embedding models with detailed information",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/embedding-models",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": true,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "get_v1_embedding_models"
+  },
+  {
+    "id": "post_v1_embeddings",
+    "method": "POST",
+    "path": "/api/v1/embeddings",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "embeddings",
+    "description": "Create embeddings for text using OpenAI-compatible and alternative embedding models",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [
+      "application/json"
+    ],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_embeddings"
+  },
+  {
+    "id": "get_v1_evals",
+    "method": "GET",
+    "path": "/api/v1/evals",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "List legacy evaluators",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_evals"
+  },
+  {
+    "id": "post_v1_evals",
+    "method": "POST",
+    "path": "/api/v1/evals",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "Create legacy evaluator",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_evals"
+  },
+  {
+    "id": "get_v1_evals_dashboard",
+    "method": "GET",
+    "path": "/api/v1/evals/dashboard",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "Dashboard",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_evals_dashboard"
+  },
+  {
+    "id": "get_v1_evals_datasets",
+    "method": "GET",
+    "path": "/api/v1/evals/datasets",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "List datasets",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_evals_datasets"
+  },
+  {
+    "id": "post_v1_evals_datasets",
+    "method": "POST",
+    "path": "/api/v1/evals/datasets",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "Create dataset",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_evals_datasets"
+  },
+  {
+    "id": "delete_v1_evals_datasets_dataset_id",
+    "method": "DELETE",
+    "path": "/api/v1/evals/datasets/{dataset_id}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "Delete dataset",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [
+      "dataset_id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "delete_v1_evals_datasets_dataset_id"
+  },
+  {
+    "id": "get_v1_evals_datasets_dataset_id",
+    "method": "GET",
+    "path": "/api/v1/evals/datasets/{dataset_id}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "Get dataset",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [
+      "dataset_id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_evals_datasets_dataset_id"
+  },
+  {
+    "id": "get_v1_evals_datasets_dataset_id_versions",
+    "method": "GET",
+    "path": "/api/v1/evals/datasets/{dataset_id}/versions",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "List dataset versions",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [
+      "dataset_id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_evals_datasets_dataset_id_versions"
+  },
+  {
+    "id": "post_v1_evals_datasets_dataset_id_versions",
+    "method": "POST",
+    "path": "/api/v1/evals/datasets/{dataset_id}/versions",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "Create dataset version",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [
+      "dataset_id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_evals_datasets_dataset_id_versions"
+  },
+  {
+    "id": "get_v1_evals_experiments",
+    "method": "GET",
+    "path": "/api/v1/evals/experiments",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "List experiments",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_evals_experiments"
+  },
+  {
+    "id": "post_v1_evals_experiments",
+    "method": "POST",
+    "path": "/api/v1/evals/experiments",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "Create experiment",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_evals_experiments"
+  },
+  {
+    "id": "get_v1_evals_experiments_experiment_id",
+    "method": "GET",
+    "path": "/api/v1/evals/experiments/{experiment_id}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "Get experiment",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [
+      "experiment_id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_evals_experiments_experiment_id"
+  },
+  {
+    "id": "post_v1_evals_experiments_experiment_id_cancel",
+    "method": "POST",
+    "path": "/api/v1/evals/experiments/{experiment_id}/cancel",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "Cancel experiment",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [
+      "experiment_id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_evals_experiments_experiment_id_cancel"
+  },
+  {
+    "id": "get_v1_evals_experiments_experiment_id_output_items",
+    "method": "GET",
+    "path": "/api/v1/evals/experiments/{experiment_id}/output_items",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "List experiment output items",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [
+      "experiment_id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_evals_experiments_experiment_id_o_5b4c8b8b"
+  },
+  {
+    "id": "post_v1_evals_experiments_experiment_id_rerun",
+    "method": "POST",
+    "path": "/api/v1/evals/experiments/{experiment_id}/rerun",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "Rerun experiment",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [
+      "experiment_id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_evals_experiments_experiment_id_rerun"
+  },
+  {
+    "id": "get_v1_evals_projects",
+    "method": "GET",
+    "path": "/api/v1/evals/projects",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "List projects",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_evals_projects"
+  },
+  {
+    "id": "post_v1_evals_projects",
+    "method": "POST",
+    "path": "/api/v1/evals/projects",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "Create project",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_evals_projects"
+  },
+  {
+    "id": "delete_v1_evals_projects_project_id",
+    "method": "DELETE",
+    "path": "/api/v1/evals/projects/{project_id}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "Delete project",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [
+      "project_id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "delete_v1_evals_projects_project_id"
+  },
+  {
+    "id": "get_v1_evals_projects_project_id",
+    "method": "GET",
+    "path": "/api/v1/evals/projects/{project_id}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "Get project",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [
+      "project_id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_evals_projects_project_id"
+  },
+  {
+    "id": "patch_v1_evals_projects_project_id",
+    "method": "PATCH",
+    "path": "/api/v1/evals/projects/{project_id}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "Update project",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [
+      "project_id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "patch_v1_evals_projects_project_id"
+  },
+  {
+    "id": "get_v1_evals_scorers",
+    "method": "GET",
+    "path": "/api/v1/evals/scorers",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "List scorers",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_evals_scorers"
+  },
+  {
+    "id": "post_v1_evals_scorers",
+    "method": "POST",
+    "path": "/api/v1/evals/scorers",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "Create scorer",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_evals_scorers"
+  },
+  {
+    "id": "delete_v1_evals_scorers_scorer_id",
+    "method": "DELETE",
+    "path": "/api/v1/evals/scorers/{scorer_id}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "Delete scorer",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [
+      "scorer_id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "delete_v1_evals_scorers_scorer_id"
+  },
+  {
+    "id": "get_v1_evals_scorers_scorer_id",
+    "method": "GET",
+    "path": "/api/v1/evals/scorers/{scorer_id}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "Get latest scorer",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [
+      "scorer_id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_evals_scorers_scorer_id"
+  },
+  {
+    "id": "get_v1_evals_traces",
+    "method": "GET",
+    "path": "/api/v1/evals/traces",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "List traces",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_evals_traces"
+  },
+  {
+    "id": "get_v1_evals_traces_trace_id",
+    "method": "GET",
+    "path": "/api/v1/evals/traces/{trace_id}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "Get trace",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [
+      "trace_id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_evals_traces_trace_id"
+  },
+  {
+    "id": "post_v1_evals_eval_id_runs",
+    "method": "POST",
+    "path": "/api/v1/evals/{eval_id}/runs",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "Run legacy evaluator",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [
+      "eval_id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_evals_eval_id_runs"
+  },
+  {
+    "id": "get_v1_evals_eval_id_runs_run_id",
+    "method": "GET",
+    "path": "/api/v1/evals/{eval_id}/runs/{run_id}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "Get stored legacy run",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [
+      "eval_id",
+      "run_id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_evals_eval_id_runs_run_id"
+  },
+  {
+    "id": "get_v1_evals_eval_id_runs_run_id_output_items",
+    "method": "GET",
+    "path": "/api/v1/evals/{eval_id}/runs/{run_id}/output_items",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "evals",
+    "description": "Get stored legacy run output items",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/evals",
+    "pathParams": [
+      "eval_id",
+      "run_id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_evals_eval_id_runs_run_id_output_items"
+  },
+  {
+    "id": "post_v1_feedback",
+    "method": "POST",
+    "path": "/api/v1/feedback",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "feedback",
+    "description": "Submit private API feedback",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [
+      "application/json"
+    ],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "Idempotency-Key",
+        "in": "header",
+        "required": true,
+        "description": "Unique report identity. Reuse the same value and body after network failures, 429 or 503. Do not use the inference X-Request-ID as a substitute.",
+        "schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 128,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{7,127}$"
+        }
+      }
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_feedback"
+  },
+  {
+    "id": "get_v1_feedback_id",
+    "method": "GET",
+    "path": "/api/v1/feedback/{id}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "feedback",
+    "description": "Retrieve feedback status and latest team response",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "required": true,
+        "schema": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-4[0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+        },
+        "description": "UUID returned by submission, not the website ticket ID."
+      }
+    ],
+    "pathParams": [
+      "id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_feedback_id"
+  },
+  {
+    "id": "get_v1_files",
+    "method": "GET",
+    "path": "/api/v1/files",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "files",
+    "description": "List batch files",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/batches",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_files"
+  },
+  {
+    "id": "post_v1_files",
+    "method": "POST",
+    "path": "/api/v1/files",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "files",
+    "description": "Upload a JSONL batch input file",
+    "request": "multipart",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/batches",
+    "requestContentTypes": [
+      "multipart/form-data"
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_files"
+  },
+  {
+    "id": "delete_v1_files_file_id",
+    "method": "DELETE",
+    "path": "/api/v1/files/{file_id}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "files",
+    "description": "Delete an unused batch file",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/batches",
+    "pathParams": [
+      "file_id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "delete_v1_files_file_id"
+  },
+  {
+    "id": "get_v1_files_file_id",
+    "method": "GET",
+    "path": "/api/v1/files/{file_id}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "files",
+    "description": "Retrieve batch file metadata",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/batches",
+    "pathParams": [
+      "file_id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_files_file_id"
+  },
+  {
+    "id": "get_v1_files_file_id_content",
+    "method": "GET",
+    "path": "/api/v1/files/{file_id}/content",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "files",
+    "description": "Download JSONL batch results or file content",
+    "request": "none",
+    "response": "text",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/batches",
+    "pathParams": [
+      "file_id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_files_file_id_content"
+  },
+  {
+    "id": "post_generate_image",
+    "method": "POST",
+    "path": "/api/generate-image",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "images",
+    "description": "Native image generation endpoint",
+    "request": "json",
+    "response": "json",
+    "source": "https://nano-gpt.com/api",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_generate_image"
+  },
+  {
+    "id": "get_v1_image_models",
+    "method": "GET",
+    "path": "/api/v1/image-models",
+    "origin": "api",
+    "auth": "none",
+    "group": "images",
+    "description": "List image model capabilities",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/image-generation",
+    "optionalAuth": true,
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "get_v1_image_models"
+  },
+  {
+    "id": "post_v1_images",
+    "method": "POST",
+    "path": "/api/v1/images",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "images",
+    "description": "Generate or transform images through the normalized Image API",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/image-generation",
+    "supportsStream": false,
+    "notes": "Normalized Image API currently rejects stream:true and provider selection. Inspect supported_parameters for each model.",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_images"
+  },
+  {
+    "id": "post_v1_images_edit",
+    "method": "POST",
+    "path": "/api/v1/images/edit",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "images",
+    "description": "Alias for OpenAI compatible image editing",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/image-generation",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_images_edit"
+  },
+  {
+    "id": "post_v1_images_edits",
+    "method": "POST",
+    "path": "/api/v1/images/edits",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "images",
+    "description": "Edit images with JSON references or multipart files",
+    "request": "multipart",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/image-edits",
+    "requestContentTypes": [
+      "multipart/form-data",
+      "application/json"
+    ],
+    "sources": [
+      "https://docs.nano-gpt.com/api-reference/openapi.json",
+      "https://docs.nano-gpt.com/api-reference/endpoint/image-edits"
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_images_edits"
+  },
+  {
+    "id": "post_v1_images_generations",
+    "method": "POST",
+    "path": "/api/v1/images/generations",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "images",
+    "description": "Creates an image generation for the provided prompt (OpenAI-compatible).",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [
+      "application/json"
+    ],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": true,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_images_generations"
+  },
+  {
+    "id": "get_v1_images_models",
+    "method": "GET",
+    "path": "/api/v1/images/models",
+    "origin": "api",
+    "auth": "none",
+    "group": "images",
+    "description": "List normalized Image API models",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/image-generation",
+    "optionalAuth": true,
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "get_v1_images_models"
+  },
+  {
+    "id": "get_v1_images_models_modelId_endpoints",
+    "method": "GET",
+    "path": "/api/v1/images/models/{modelId}/endpoints",
+    "origin": "api",
+    "auth": "none",
+    "group": "images",
+    "description": "Get endpoints and supported parameters for an image model",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/image-generation",
+    "optionalAuth": true,
+    "pathEncoding": {
+      "modelId": "segments"
+    },
+    "pathParams": [
+      "modelId"
+    ],
+    "authHeaders": [],
+    "toolName": "get_v1_images_models_modelid_endpoints"
+  },
+  {
+    "id": "get_beta_batches",
+    "method": "GET",
+    "path": "/api/beta/batches",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "inline_batches",
+    "description": "List batches",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/batches",
+    "sources": [
+      "https://docs.nano-gpt.com/api-reference/openapi.json",
+      "https://docs.nano-gpt.com/api-reference/endpoint/batches"
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_beta_batches"
+  },
+  {
+    "id": "post_beta_batches",
+    "method": "POST",
+    "path": "/api/beta/batches",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "inline_batches",
+    "description": "Create a batch",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/batches",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_beta_batches"
+  },
+  {
+    "id": "get_beta_batches_batch_id",
+    "method": "GET",
+    "path": "/api/beta/batches/{batch_id}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "inline_batches",
+    "description": "Read a batch status",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/batches",
+    "pathParams": [
+      "batch_id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_beta_batches_batch_id"
+  },
+  {
+    "id": "post_beta_batches_batch_id_cancel",
+    "method": "POST",
+    "path": "/api/beta/batches/{batch_id}/cancel",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "inline_batches",
+    "description": "Cancel a batch",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/batches",
+    "pathParams": [
+      "batch_id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_beta_batches_batch_id_cancel"
+  },
+  {
+    "id": "get_management_v1_api_keys",
+    "method": "GET",
+    "path": "/api/management/v1/api-keys",
+    "origin": "web",
+    "auth": "management",
+    "group": "management",
+    "description": "List inference API keys",
+    "request": "none",
+    "response": "json",
+    "source": "https://nano-gpt.com/management-openapi.json",
+    "parameters": [],
+    "security": [
+      {
+        "managementBearerAuth": []
+      }
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <management token>"
+    ],
+    "requiredScopes": [
+      "api_keys:read"
+    ],
+    "toolName": "get_management_v1_api_keys"
+  },
+  {
+    "id": "post_management_v1_api_keys",
+    "method": "POST",
+    "path": "/api/management/v1/api-keys",
+    "origin": "web",
+    "auth": "management",
+    "group": "management",
+    "description": "Create an inference API key",
+    "request": "json",
+    "response": "json",
+    "source": "https://nano-gpt.com/management-openapi.json",
+    "parameters": [
+      {
+        "$ref": "#/components/parameters/IdempotencyKey"
+      }
+    ],
+    "security": [
+      {
+        "managementBearerAuth": []
+      }
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <management token>"
+    ],
+    "requiredHeaders": [
+      "Idempotency-Key"
+    ],
+    "requiredScopes": [
+      "api_keys:write"
+    ],
+    "toolName": "post_management_v1_api_keys"
+  },
+  {
+    "id": "delete_management_v1_api_keys_id",
+    "method": "DELETE",
+    "path": "/api/management/v1/api-keys/{id}",
+    "origin": "web",
+    "auth": "management",
+    "group": "management",
+    "description": "Revoke an inference API key",
+    "request": "none",
+    "response": "json",
+    "source": "https://nano-gpt.com/management-openapi.json",
+    "parameters": [],
+    "security": [
+      {
+        "managementBearerAuth": []
+      }
+    ],
+    "pathParams": [
+      "id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <management token>"
+    ],
+    "requiredScopes": [
+      "api_keys:write"
+    ],
+    "toolName": "delete_management_v1_api_keys_id"
+  },
+  {
+    "id": "get_management_v1_api_keys_id",
+    "method": "GET",
+    "path": "/api/management/v1/api-keys/{id}",
+    "origin": "web",
+    "auth": "management",
+    "group": "management",
+    "description": "Retrieve an inference API key",
+    "request": "none",
+    "response": "json",
+    "source": "https://nano-gpt.com/management-openapi.json",
+    "parameters": [],
+    "security": [
+      {
+        "managementBearerAuth": []
+      }
+    ],
+    "pathParams": [
+      "id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <management token>"
+    ],
+    "requiredScopes": [
+      "api_keys:read"
+    ],
+    "toolName": "get_management_v1_api_keys_id"
+  },
+  {
+    "id": "patch_management_v1_api_keys_id",
+    "method": "PATCH",
+    "path": "/api/management/v1/api-keys/{id}",
+    "origin": "web",
+    "auth": "management",
+    "group": "management",
+    "description": "Update an inference API key",
+    "request": "json",
+    "response": "json",
+    "source": "https://nano-gpt.com/management-openapi.json",
+    "parameters": [],
+    "security": [
+      {
+        "managementBearerAuth": []
+      }
+    ],
+    "pathParams": [
+      "id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <management token>"
+    ],
+    "requiredScopes": [
+      "api_keys:write"
+    ],
+    "toolName": "patch_management_v1_api_keys_id"
+  },
+  {
+    "id": "get_management_v1_model_presets",
+    "method": "GET",
+    "path": "/api/management/v1/model-presets",
+    "origin": "web",
+    "auth": "management",
+    "group": "management",
+    "description": "List API-managed model presets",
+    "request": "none",
+    "response": "json",
+    "source": "https://nano-gpt.com/management-openapi.json",
+    "parameters": [],
+    "security": [
+      {
+        "managementBearerAuth": []
+      }
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <management token>"
+    ],
+    "requiredScopes": [
+      "model_presets:read"
+    ],
+    "toolName": "get_management_v1_model_presets"
+  },
+  {
+    "id": "delete_management_v1_model_presets_name",
+    "method": "DELETE",
+    "path": "/api/management/v1/model-presets/{name}",
+    "origin": "web",
+    "auth": "management",
+    "group": "management",
+    "description": "Delete an API-managed model preset",
+    "request": "none",
+    "response": "json",
+    "source": "https://nano-gpt.com/management-openapi.json",
+    "parameters": [],
+    "security": [
+      {
+        "managementBearerAuth": []
+      }
+    ],
+    "pathParams": [
+      "name"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <management token>"
+    ],
+    "requiredScopes": [
+      "model_presets:write"
+    ],
+    "toolName": "delete_management_v1_model_presets_name"
+  },
+  {
+    "id": "get_management_v1_model_presets_name",
+    "method": "GET",
+    "path": "/api/management/v1/model-presets/{name}",
+    "origin": "web",
+    "auth": "management",
+    "group": "management",
+    "description": "Read an API-managed model preset",
+    "request": "none",
+    "response": "json",
+    "source": "https://nano-gpt.com/management-openapi.json",
+    "parameters": [],
+    "security": [
+      {
+        "managementBearerAuth": []
+      }
+    ],
+    "pathParams": [
+      "name"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <management token>"
+    ],
+    "requiredScopes": [
+      "model_presets:read"
+    ],
+    "toolName": "get_management_v1_model_presets_name"
+  },
+  {
+    "id": "put_management_v1_model_presets_name",
+    "method": "PUT",
+    "path": "/api/management/v1/model-presets/{name}",
+    "origin": "web",
+    "auth": "management",
+    "group": "management",
+    "description": "Create or replace an API-managed model preset",
+    "request": "json",
+    "response": "json",
+    "source": "https://nano-gpt.com/management-openapi.json",
+    "parameters": [],
+    "security": [
+      {
+        "managementBearerAuth": []
+      }
+    ],
+    "pathParams": [
+      "name"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <management token>"
+    ],
+    "requiredScopes": [
+      "model_presets:write"
+    ],
+    "toolName": "put_management_v1_model_presets_name"
+  },
+  {
+    "id": "get_management_v1_subscription_usage",
+    "method": "GET",
+    "path": "/api/management/v1/subscription/usage",
+    "origin": "web",
+    "auth": "management",
+    "group": "management",
+    "description": "Read subscription usage",
+    "request": "none",
+    "response": "json",
+    "source": "https://nano-gpt.com/management-openapi.json",
+    "parameters": [],
+    "security": [
+      {
+        "managementBearerAuth": []
+      }
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <management token>"
+    ],
+    "requiredScopes": [
+      "usage:read"
+    ],
+    "toolName": "get_management_v1_subscription_usage"
+  },
+  {
+    "id": "post_v1_memory",
+    "method": "POST",
+    "path": "/api/v1/memory",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "memory",
+    "description": "Compress a conversation with Context Memory and return compressed messages and usage (no model inference)",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [
+      "application/json"
+    ],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_memory"
+  },
+  {
+    "id": "get_v1_messages_batches",
+    "method": "GET",
+    "path": "/api/v1/messages/batches",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "message_batches",
+    "description": "List Anthropic Message Batches",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "limit",
+        "in": "query",
+        "schema": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100,
+          "default": 20
+        }
+      },
+      {
+        "name": "after_id",
+        "in": "query",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "before_id",
+        "in": "query",
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_messages_batches"
+  },
+  {
+    "id": "post_v1_messages_batches",
+    "method": "POST",
+    "path": "/api/v1/messages/batches",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "message_batches",
+    "description": "Create an Anthropic Message Batch",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [
+      "application/json"
+    ],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "Idempotency-Key",
+        "in": "header",
+        "required": false,
+        "description": "Choose a new value for each batch and reuse it with the same body on retries. A different payload returns 409. Stored creation failures can be replayed.",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "anthropic-beta",
+        "in": "header",
+        "required": false,
+        "description": "Comma-separated Anthropic beta flags, forwarded alongside flags required by the request. Does not bypass batch validation.",
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_messages_batches"
+  },
+  {
+    "id": "delete_v1_messages_batches_id",
+    "method": "DELETE",
+    "path": "/api/v1/messages/batches/{id}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "message_batches",
+    "description": "Delete an Anthropic Message Batch",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "required": true,
+        "schema": {
+          "type": "string"
+        },
+        "description": "NanoGPT file or batch object ID."
+      }
+    ],
+    "pathParams": [
+      "id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "delete_v1_messages_batches_id"
+  },
+  {
+    "id": "get_v1_messages_batches_id",
+    "method": "GET",
+    "path": "/api/v1/messages/batches/{id}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "message_batches",
+    "description": "Retrieve an Anthropic Message Batch",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "required": true,
+        "schema": {
+          "type": "string"
+        },
+        "description": "NanoGPT file or batch object ID."
+      }
+    ],
+    "pathParams": [
+      "id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_messages_batches_id"
+  },
+  {
+    "id": "post_v1_messages_batches_id_cancel",
+    "method": "POST",
+    "path": "/api/v1/messages/batches/{id}/cancel",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "message_batches",
+    "description": "Cancel an Anthropic Message Batch",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "required": true,
+        "schema": {
+          "type": "string"
+        },
+        "description": "NanoGPT file or batch object ID."
+      }
+    ],
+    "pathParams": [
+      "id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_messages_batches_id_cancel"
+  },
+  {
+    "id": "get_v1_messages_batches_id_results",
+    "method": "GET",
+    "path": "/api/v1/messages/batches/{id}/results",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "message_batches",
+    "description": "Download Anthropic Message Batch results",
+    "request": "none",
+    "response": "text",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/jsonl"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "required": true,
+        "schema": {
+          "type": "string"
+        },
+        "description": "NanoGPT file or batch object ID."
+      }
+    ],
+    "pathParams": [
+      "id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_messages_batches_id_results"
+  },
+  {
+    "id": "post_v1_messages",
+    "method": "POST",
+    "path": "/api/v1/messages",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "messages",
+    "description": "Create an Anthropic-compatible message",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [
+      "application/json"
+    ],
+    "responseContentTypes": [
+      "application/json",
+      "text/event-stream"
+    ],
+    "optionalAuth": false,
+    "parameters": [],
+    "supportsStream": true,
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_messages"
+  },
+  {
+    "id": "post_v1_messages_count_tokens",
+    "method": "POST",
+    "path": "/api/v1/messages/count_tokens",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "messages",
+    "description": "Estimate token count for Anthropic Messages requests",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/messages-count-tokens",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_messages_count_tokens"
+  },
+  {
+    "id": "get_explore_search",
+    "method": "GET",
+    "path": "/api/explore/search",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "models",
+    "description": "Search explore records. The distillation filter applies only when searching text models.",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "type",
+        "in": "query",
+        "description": "Explore result type. Use `text` with `distillation=allowed` to search distillation-allowed text models.",
+        "required": false,
+        "schema": {
+          "type": "string",
+          "example": "text"
+        }
+      },
+      {
+        "name": "q",
+        "in": "query",
+        "description": "Search query.",
+        "required": false,
+        "schema": {
+          "type": "string",
+          "example": "qwen"
+        }
+      },
+      {
+        "name": "distillation",
+        "in": "query",
+        "description": "When set to `allowed` with `type=text`, returns only text models whose model-level distillation policy is allowed.",
+        "required": false,
+        "schema": {
+          "type": "string",
+          "enum": [
+            "allowed"
+          ],
+          "example": "allowed"
+        }
+      }
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_explore_search"
+  },
+  {
+    "id": "get_explore_text_models",
+    "method": "GET",
+    "path": "/api/explore/text-models",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "models",
+    "description": "Explore text model records. Supports filtering to models whose model-level distillation policy is allowed.",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "distillation",
+        "in": "query",
+        "description": "When set to `allowed`, returns only text models whose model-level distillation policy is allowed. Without this filter, text model responses report `meta.distillation` as `all`.",
+        "required": false,
+        "schema": {
+          "type": "string",
+          "enum": [
+            "allowed"
+          ],
+          "example": "allowed"
+        }
+      }
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_explore_text_models"
+  },
+  {
+    "id": "get_models",
+    "method": "GET",
+    "path": "/api/models",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "models",
+    "description": "Legacy endpoint to list available models",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_models"
+  },
+  {
+    "id": "get_models_canonicalId_providers",
+    "method": "GET",
+    "path": "/api/models/{canonicalId}/providers",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "models",
+    "description": "List available providers and pricing for a model that supports provider selection",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "canonicalId",
+        "in": "path",
+        "description": "Canonical model ID",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "pathEncoding": {
+      "canonicalId": "segments"
+    },
+    "pathParams": [
+      "canonicalId"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_models_canonicalid_providers"
+  },
+  {
+    "id": "get_paid_v1_models",
+    "method": "GET",
+    "path": "/api/paid/v1/models",
+    "origin": "api",
+    "auth": "none",
+    "group": "models",
+    "description": "List paid models",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/models",
+    "optionalAuth": true,
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "get_paid_v1_models"
+  },
+  {
+    "id": "get_personalized_v1_models",
+    "method": "GET",
+    "path": "/api/personalized/v1/models",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "models",
+    "description": "List models filtered by account visibility preferences",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/personalized-models",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_personalized_v1_models"
+  },
+  {
+    "id": "get_subscription_v1_models",
+    "method": "GET",
+    "path": "/api/subscription/v1/models",
+    "origin": "api",
+    "auth": "none",
+    "group": "models",
+    "description": "List subscription-included models",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/models",
+    "optionalAuth": true,
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "get_subscription_v1_models"
+  },
+  {
+    "id": "get_v1_agent_capabilities",
+    "method": "GET",
+    "path": "/api/v1/agent-capabilities",
+    "origin": "api",
+    "auth": "none",
+    "group": "models",
+    "description": "Discover supported hosted tools and agent extensions",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/miscellaneous/hosted-tool-search",
+    "optionalAuth": true,
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "get_v1_agent_capabilities"
+  },
+  {
+    "id": "get_v1_models",
+    "method": "GET",
+    "path": "/api/v1/models",
+    "origin": "api",
+    "auth": "none",
+    "group": "models",
+    "description": "List available models. The default response is intentionally minimal for OpenAI compatibility; use `detailed=true` for capabilities, supported service tiers, pricing, and paused TE",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/models",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": true,
+    "parameters": [
+      {
+        "name": "detailed",
+        "in": "query",
+        "description": "Returns detailed model information including capabilities, `supported_service_tiers`, and pricing. Inspect `supported_service_tiers` to discover whether a model accepts `flex`, `fast`, or the legacy `priority` alias; an empty array means only the default tier is available. Detailed mode also retains paused TEE entries with available=false, status=paused, unavailable_reason=tee_verification and providers=[]. Exclude them when selecting a model.",
+        "required": false,
+        "schema": {
+          "type": "boolean",
+          "default": false
+        }
+      },
+      {
+        "name": "sort",
+        "in": "query",
+        "description": "Reorders the returned model list without adding or hiding models. `favorites` orders by the authenticated account's recent model usage and requires a valid API key; without one it falls back to normal ordering. `mostused` orders by global completed model usage and does not require authentication. Unused or unranked models remain after ranked models in normal catalog order. Invalid values are ignored.",
+        "required": false,
+        "schema": {
+          "type": "string",
+          "enum": [
+            "favorites",
+            "mostused"
+          ],
+          "example": "favorites"
+        }
+      },
+      {
+        "name": "output_modalities",
+        "in": "query",
+        "description": "Decision models are left out of this list by default because they reject plain chat requests. `decisions` lists only decision models; `text,decisions` lists chat models and decision models together.",
+        "required": false,
+        "schema": {
+          "type": "string",
+          "example": "decisions"
+        }
+      }
+    ],
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "get_v1_models"
+  },
+  {
+    "id": "post_nsfw_image",
+    "method": "POST",
+    "path": "/api/nsfw/image",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "moderation",
+    "description": "Binary NSFW classification for image URLs or data URLs",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [
+      "application/json"
+    ],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_nsfw_image"
+  },
+  {
+    "id": "get_v1_moderation_models",
+    "method": "GET",
+    "path": "/api/v1/moderation-models",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "moderation",
+    "description": "List available moderation models, capabilities, context limits, and pricing",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "detailed",
+        "in": "query",
+        "description": "When false, returns a compact OpenAI-style model list",
+        "required": false,
+        "schema": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_moderation_models"
+  },
+  {
+    "id": "post_v1_moderations",
+    "method": "POST",
+    "path": "/api/v1/moderations",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "moderation",
+    "description": "Classify text, image, or mixed content for safety",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [
+      "application/json"
+    ],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_moderations"
+  },
+  {
+    "id": "post_deposit_create",
+    "method": "POST",
+    "path": "/api/deposit/create",
+    "origin": "web",
+    "auth": "apiKey",
+    "group": "payments",
+    "description": "Create a native POL (Polygon) or USDT (BNB Smart Chain) payment window",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [
+      "application/json"
+    ],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "Idempotency-Key",
+        "in": "header",
+        "required": false,
+        "description": "Recommended unique key per logical top-up, 8-128 visible ASCII characters without spaces. Receipts last 24 hours. Retry with the same key and unchanged amount/token/expiry after a timeout. Changed payload returns 409. Replays verify current status and never create a new window. Uncertain attempts remain claimed; repeated idempotency_in_progress requires investigation rather than a new key or another transfer. Never reuse keys for later payments. Does not deduplicate wallet transfers. Supported only for native POL on Polygon and USDT on BNB Smart Chain; any other network or token returns 400.",
+        "schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 128,
+          "pattern": "^[\\x21-\\x7e]{8,128}$"
+        }
+      }
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_deposit_create"
+  },
+  {
+    "id": "get_get_fiat_prices",
+    "method": "GET",
+    "path": "/api/get-fiat-prices",
+    "origin": "web",
+    "auth": "none",
+    "group": "payments",
+    "description": "Get fiat exchange rates (USD conversion rates for common currencies).",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "get_get_fiat_prices"
+  },
+  {
+    "id": "get_get_nano_price",
+    "method": "GET",
+    "path": "/api/get-nano-price",
+    "origin": "web",
+    "auth": "none",
+    "group": "payments",
+    "description": "Get the latest NANO/USD price used by Nano-related deposit flows.",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "get_get_nano_price"
+  },
+  {
+    "id": "post_receive_nano",
+    "method": "POST",
+    "path": "/api/receive-nano",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "payments",
+    "description": "Process pending Nano transactions for the account",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_receive_nano"
+  },
+  {
+    "id": "post_transaction_create_daimo_ticker",
+    "method": "POST",
+    "path": "/api/transaction/create/daimo/{ticker}",
+    "origin": "web",
+    "auth": "apiKey",
+    "group": "payments",
+    "description": "Create a multi-chain payment intent via Daimo Pay. Daimo settles these payments as USDC.",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [
+      "application/json"
+    ],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "ticker",
+        "in": "path",
+        "description": "Daimo payment ticker",
+        "required": true,
+        "schema": {
+          "type": "string",
+          "enum": [
+            "usdc",
+            "usdt",
+            "eth",
+            "sol"
+          ]
+        }
+      }
+    ],
+    "pathParams": [
+      "ticker"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_transaction_create_daimo_ticker"
+  },
+  {
+    "id": "post_transaction_create_usd",
+    "method": "POST",
+    "path": "/api/transaction/create/usd",
+    "origin": "web",
+    "auth": "apiKey",
+    "group": "payments",
+    "description": "Create a Stripe Checkout session for card deposits.",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [
+      "application/json"
+    ],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_transaction_create_usd"
+  },
+  {
+    "id": "post_transaction_create_ticker",
+    "method": "POST",
+    "path": "/api/transaction/create/{ticker}",
+    "origin": "web",
+    "auth": "apiKey",
+    "group": "payments",
+    "description": "Create a deposit payment intent for the specified ticker. Depending on the ticker, the response may include a pay-in address and/or a payment link. When payment confirms, the user'",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [
+      "application/json"
+    ],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "ticker",
+        "in": "path",
+        "description": "Deposit method ticker symbol",
+        "required": true,
+        "schema": {
+          "type": "string",
+          "enum": [
+            "btc",
+            "btc-ln",
+            "ltc",
+            "ltc-mweb",
+            "xmr",
+            "doge",
+            "dash",
+            "zec",
+            "bch",
+            "ban",
+            "kas",
+            "ton",
+            "near",
+            "egld",
+            "vvv",
+            "zano",
+            "fusd"
+          ]
+        }
+      }
+    ],
+    "pathParams": [
+      "ticker"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_transaction_create_ticker"
+  },
+  {
+    "id": "get_transaction_limits_ticker",
+    "method": "GET",
+    "path": "/api/transaction/limits/{ticker}",
+    "origin": "web",
+    "auth": "apiKey",
+    "group": "payments",
+    "description": "Get minimum and maximum deposit amounts for a payment method",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "ticker",
+        "in": "path",
+        "description": "Deposit method ticker symbol",
+        "required": true,
+        "schema": {
+          "type": "string",
+          "enum": [
+            "btc",
+            "btc-ln",
+            "ltc",
+            "ltc-mweb",
+            "xmr",
+            "doge",
+            "dash",
+            "zec",
+            "bch",
+            "ban",
+            "kas",
+            "ton",
+            "near",
+            "egld",
+            "vvv",
+            "zano",
+            "fusd",
+            "usdc",
+            "usdt",
+            "eth",
+            "sol",
+            "usd",
+            "eur",
+            "gbp"
+          ]
+        }
+      }
+    ],
+    "pathParams": [
+      "ticker"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_transaction_limits_ticker"
+  },
+  {
+    "id": "get_transaction_status_bnb_txId",
+    "method": "GET",
+    "path": "/api/transaction/status/bnb/{txId}",
+    "origin": "web",
+    "auth": "apiKey",
+    "group": "payments",
+    "description": "Verify a USDT (BNB Smart Chain) deposit and its credited balance",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "txId",
+        "in": "path",
+        "required": true,
+        "schema": {
+          "type": "string"
+        },
+        "description": "Complete opaque txId returned by create. Encode the entire value as one URL path segment."
+      }
+    ],
+    "pathParams": [
+      "txId"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_transaction_status_bnb_txid"
+  },
+  {
+    "id": "get_transaction_status_events",
+    "method": "GET",
+    "path": "/api/transaction/status/events",
+    "origin": "web",
+    "auth": "apiKey",
+    "group": "payments",
+    "description": "Subscribe to real-time deposit status updates via Server-Sent Events (SSE).",
+    "request": "none",
+    "response": "stream",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "text/event-stream"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "ticker",
+        "in": "query",
+        "description": "Deposit method ticker symbol",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "txId",
+        "in": "query",
+        "description": "Transaction identifier",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_transaction_status_events"
+  },
+  {
+    "id": "get_transaction_status_polygon_txId",
+    "method": "GET",
+    "path": "/api/transaction/status/polygon/{txId}",
+    "origin": "web",
+    "auth": "apiKey",
+    "group": "payments",
+    "description": "Verify a Polygon deposit and its credited balance",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "txId",
+        "in": "path",
+        "required": true,
+        "schema": {
+          "type": "string"
+        },
+        "description": "Complete opaque txId returned by create. Encode the entire value as one URL path segment."
+      }
+    ],
+    "pathParams": [
+      "txId"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_transaction_status_polygon_txid"
+  },
+  {
+    "id": "get_transaction_status_ticker_txId",
+    "method": "GET",
+    "path": "/api/transaction/status/{ticker}/{txId}",
+    "origin": "web",
+    "auth": "apiKey",
+    "group": "payments",
+    "description": "Check the status of a deposit transaction for a given ticker and transaction ID.",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "ticker",
+        "in": "path",
+        "description": "Deposit method ticker symbol",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "txId",
+        "in": "path",
+        "description": "Transaction identifier returned by the create endpoint (or a provider session ID, depending on ticker).",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "pathParams": [
+      "ticker",
+      "txId"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_transaction_status_ticker_txid"
+  },
+  {
+    "id": "post_v1_rerank",
+    "method": "POST",
+    "path": "/api/v1/rerank",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "rerank",
+    "description": "Rank documents against a query",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/rerank",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_rerank"
+  },
+  {
+    "id": "get_v1_rerank_models",
+    "method": "GET",
+    "path": "/api/v1/rerank-models",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "rerank",
+    "description": "List rerank model capabilities and prices",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/rerank",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_rerank_models"
+  },
+  {
+    "id": "get_v1_responses",
+    "method": "GET",
+    "path": "/api/v1/responses",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "responses",
+    "description": "Returns endpoint information for the Responses API",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_responses"
+  },
+  {
+    "id": "post_v1_responses",
+    "method": "POST",
+    "path": "/api/v1/responses",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "responses",
+    "description": "Create a response with the OpenAI-compatible Responses API. Compatible models can use the Responses-only hosted tool-search pilot by adding a nanogpt:tool_search or tool_search ent",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [
+      "application/json"
+    ],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": true,
+    "parameters": [
+      {
+        "name": "X-Provider",
+        "in": "header",
+        "description": "Optional explicit provider override for supported open-source models (case-insensitive). Explicit provider selection is billed pay-as-you-go at the selected provider's price, including provider-selection markup; for subscription users it bypasses subscription coverage for that request.",
+        "required": false,
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "X-Billing-Mode",
+        "in": "header",
+        "description": "Optional billing override to force pay-as-you-go without an explicit provider, or to apply saved provider preferences to subscription-included traffic (e.g., paygo). Header name is case-insensitive.",
+        "required": false,
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "X-Team-Id",
+        "in": "header",
+        "description": "Optional team context override for API-key requests. If provided, it must reference a team the caller belongs to.",
+        "required": false,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "supportsStream": true,
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_v1_responses"
+  },
+  {
+    "id": "delete_v1_responses_id",
+    "method": "DELETE",
+    "path": "/api/v1/responses/{id}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "responses",
+    "description": "Delete a stored response (soft delete)",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "Response ID",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "pathParams": [
+      "id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "delete_v1_responses_id"
+  },
+  {
+    "id": "get_v1_responses_id",
+    "method": "GET",
+    "path": "/api/v1/responses/{id}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "responses",
+    "description": "Retrieve a stored response by ID",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "Response ID",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "pathParams": [
+      "id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_responses_id"
+  },
+  {
+    "id": "get_status",
+    "method": "GET",
+    "path": "/api/status",
+    "origin": "web",
+    "auth": "none",
+    "group": "status",
+    "description": "Read current NanoGPT service health",
+    "request": "none",
+    "response": "json",
+    "source": "https://nano-gpt.com/status",
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "get_status"
+  },
+  {
+    "id": "get_subscription_referral_link",
+    "method": "GET",
+    "path": "/api/subscription/referral-link",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Get or Create Referral Link",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "get_subscription_referral_link"
+  },
+  {
+    "id": "get_teams",
+    "method": "GET",
+    "path": "/api/teams",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "List Teams",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "get_teams"
+  },
+  {
+    "id": "post_teams",
+    "method": "POST",
+    "path": "/api/teams",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Create Team",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "post_teams"
+  },
+  {
+    "id": "post_teams_invitations_accept",
+    "method": "POST",
+    "path": "/api/teams/invitations/accept",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Accept Invitation",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "post_teams_invitations_accept"
+  },
+  {
+    "id": "get_teams_invitations_lookup",
+    "method": "GET",
+    "path": "/api/teams/invitations/lookup",
+    "origin": "web",
+    "auth": "none",
+    "group": "teams",
+    "description": "Look up an invitation token",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "sources": [
+      "https://docs.nano-gpt.com/api-reference/teams"
+    ],
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "get_teams_invitations_lookup"
+  },
+  {
+    "id": "delete_teams_join",
+    "method": "DELETE",
+    "path": "/api/teams/join",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Cancel Join Request",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "delete_teams_join"
+  },
+  {
+    "id": "post_teams_join",
+    "method": "POST",
+    "path": "/api/teams/join",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Join via Invite Link",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "post_teams_join"
+  },
+  {
+    "id": "delete_teams_teamUuid",
+    "method": "DELETE",
+    "path": "/api/teams/{teamUuid}",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Delete Team",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "delete_teams_teamuuid"
+  },
+  {
+    "id": "get_teams_teamUuid",
+    "method": "GET",
+    "path": "/api/teams/{teamUuid}",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Get Team Details",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "get_teams_teamuuid"
+  },
+  {
+    "id": "patch_teams_teamUuid",
+    "method": "PATCH",
+    "path": "/api/teams/{teamUuid}",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Update Team",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "patch_teams_teamuuid"
+  },
+  {
+    "id": "get_teams_teamUuid_allowed_models",
+    "method": "GET",
+    "path": "/api/teams/{teamUuid}/allowed-models",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Get Allowed Models",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "get_teams_teamuuid_allowed_models"
+  },
+  {
+    "id": "patch_teams_teamUuid_allowed_models",
+    "method": "PATCH",
+    "path": "/api/teams/{teamUuid}/allowed-models",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Update Allowed Models",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "patch_teams_teamuuid_allowed_models"
+  },
+  {
+    "id": "get_teams_teamUuid_byok_settings",
+    "method": "GET",
+    "path": "/api/teams/{teamUuid}/byok-settings",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Get BYOK Settings",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "get_teams_teamuuid_byok_settings"
+  },
+  {
+    "id": "patch_teams_teamUuid_byok_settings",
+    "method": "PATCH",
+    "path": "/api/teams/{teamUuid}/byok-settings",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Update BYOK Settings",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "patch_teams_teamuuid_byok_settings"
+  },
+  {
+    "id": "get_teams_teamUuid_invitations",
+    "method": "GET",
+    "path": "/api/teams/{teamUuid}/invitations",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "List Pending Invitations",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "get_teams_teamuuid_invitations"
+  },
+  {
+    "id": "patch_teams_teamUuid_invitations",
+    "method": "PATCH",
+    "path": "/api/teams/{teamUuid}/invitations",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Revoke Invitation",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "patch_teams_teamuuid_invitations"
+  },
+  {
+    "id": "post_teams_teamUuid_invitations",
+    "method": "POST",
+    "path": "/api/teams/{teamUuid}/invitations",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Send Invitation",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "post_teams_teamuuid_invitations"
+  },
+  {
+    "id": "get_teams_teamUuid_invite_link",
+    "method": "GET",
+    "path": "/api/teams/{teamUuid}/invite-link",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Get Invite Link Status",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "get_teams_teamuuid_invite_link"
+  },
+  {
+    "id": "post_teams_teamUuid_invite_link",
+    "method": "POST",
+    "path": "/api/teams/{teamUuid}/invite-link",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Enable/Disable Invite Link",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "post_teams_teamuuid_invite_link"
+  },
+  {
+    "id": "post_teams_teamUuid_invite_link_email",
+    "method": "POST",
+    "path": "/api/teams/{teamUuid}/invite-link/email",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Send Invite Link via Email",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "post_teams_teamuuid_invite_link_email"
+  },
+  {
+    "id": "delete_teams_teamUuid_join_requests",
+    "method": "DELETE",
+    "path": "/api/teams/{teamUuid}/join-requests",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Delete Join Request",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "delete_teams_teamuuid_join_requests"
+  },
+  {
+    "id": "get_teams_teamUuid_join_requests",
+    "method": "GET",
+    "path": "/api/teams/{teamUuid}/join-requests",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "List Join Requests",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "get_teams_teamuuid_join_requests"
+  },
+  {
+    "id": "patch_teams_teamUuid_join_requests",
+    "method": "PATCH",
+    "path": "/api/teams/{teamUuid}/join-requests",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Accept/Reject Join Request",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "patch_teams_teamuuid_join_requests"
+  },
+  {
+    "id": "post_teams_teamUuid_leave",
+    "method": "POST",
+    "path": "/api/teams/{teamUuid}/leave",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Leave Team",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "post_teams_teamuuid_leave"
+  },
+  {
+    "id": "delete_teams_teamUuid_members",
+    "method": "DELETE",
+    "path": "/api/teams/{teamUuid}/members",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Remove Member",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "delete_teams_teamuuid_members"
+  },
+  {
+    "id": "get_teams_teamUuid_members",
+    "method": "GET",
+    "path": "/api/teams/{teamUuid}/members",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "List Members",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "get_teams_teamuuid_members"
+  },
+  {
+    "id": "patch_teams_teamUuid_members",
+    "method": "PATCH",
+    "path": "/api/teams/{teamUuid}/members",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Update Member Usage Limits",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "sources": [
+      "https://docs.nano-gpt.com/api-reference/teams"
+    ],
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "patch_teams_teamuuid_members"
+  },
+  {
+    "id": "get_teams_teamUuid_members_self",
+    "method": "GET",
+    "path": "/api/teams/{teamUuid}/members/self",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Get Own Preferences",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "get_teams_teamuuid_members_self"
+  },
+  {
+    "id": "patch_teams_teamUuid_members_self",
+    "method": "PATCH",
+    "path": "/api/teams/{teamUuid}/members/self",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Update Own Preferences",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "patch_teams_teamuuid_members_self"
+  },
+  {
+    "id": "post_teams_teamUuid_owner",
+    "method": "POST",
+    "path": "/api/teams/{teamUuid}/owner",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Transfer Ownership",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "post_teams_teamuuid_owner"
+  },
+  {
+    "id": "delete_teams_teamUuid_provider_keys",
+    "method": "DELETE",
+    "path": "/api/teams/{teamUuid}/provider-keys",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Revoke a Team Provider Key",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "delete_teams_teamuuid_provider_keys"
+  },
+  {
+    "id": "get_teams_teamUuid_provider_keys",
+    "method": "GET",
+    "path": "/api/teams/{teamUuid}/provider-keys",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "List Team Provider Keys",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "get_teams_teamuuid_provider_keys"
+  },
+  {
+    "id": "patch_teams_teamUuid_provider_keys",
+    "method": "PATCH",
+    "path": "/api/teams/{teamUuid}/provider-keys",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Update team BYOK key settings",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/miscellaneous/byok",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "patch_teams_teamuuid_provider_keys"
+  },
+  {
+    "id": "post_teams_teamUuid_provider_keys",
+    "method": "POST",
+    "path": "/api/teams/{teamUuid}/provider-keys",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Add or Replace a Team Provider Key",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "post_teams_teamuuid_provider_keys"
+  },
+  {
+    "id": "post_teams_teamUuid_provider_keys_validate",
+    "method": "POST",
+    "path": "/api/teams/{teamUuid}/provider-keys/validate",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Validate a Team Provider Key (Optional Preflight)",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "post_teams_teamuuid_provider_keys_validate"
+  },
+  {
+    "id": "patch_teams_teamUuid_settings",
+    "method": "PATCH",
+    "path": "/api/teams/{teamUuid}/settings",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Update Team Settings",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "patch_teams_teamuuid_settings"
+  },
+  {
+    "id": "get_teams_teamUuid_usage",
+    "method": "GET",
+    "path": "/api/teams/{teamUuid}/usage",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Get Team Usage",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "get_teams_teamuuid_usage"
+  },
+  {
+    "id": "patch_user_default_team",
+    "method": "PATCH",
+    "path": "/api/user/default-team",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Set Default Team",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "patch_user_default_team"
+  },
+  {
+    "id": "get_user_responses_retention",
+    "method": "GET",
+    "path": "/api/user/responses-retention",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Get User Responses Retention",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "get_user_responses_retention"
+  },
+  {
+    "id": "post_user_responses_retention",
+    "method": "POST",
+    "path": "/api/user/responses-retention",
+    "origin": "web",
+    "auth": "session",
+    "group": "teams",
+    "description": "Set User Responses Retention",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/teams",
+    "pathParams": [],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "post_user_responses_retention"
+  },
+  {
+    "id": "get_v1_tee_attestation",
+    "method": "GET",
+    "path": "/api/v1/tee/attestation",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "tee",
+    "description": "Fetch TEE attestation report for a model",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "model",
+        "in": "query",
+        "description": "TEE model to attest",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "nonce",
+        "in": "query",
+        "description": "A fresh nonce of 64 lowercase hex characters. Required with report=aci",
+        "required": false,
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "report",
+        "in": "query",
+        "description": "Set to aci to get the gateway report whose TDX quote binds the receipt signing keys and your nonce",
+        "required": false,
+        "schema": {
+          "type": "string",
+          "enum": [
+            "aci"
+          ]
+        }
+      }
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_tee_attestation"
+  },
+  {
+    "id": "get_v1_tee_signature_requestId",
+    "method": "GET",
+    "path": "/api/v1/tee/signature/{requestId}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "tee",
+    "description": "Fetch the signed receipt for a chat request, using its X-Receipt-Id value or response body id. The key must belong to the account that made the request.",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "requestId",
+        "in": "path",
+        "description": "Receipt ID (X-Receipt-Id) or the response body id",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "model",
+        "in": "query",
+        "description": "TEE model to attest",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "signing_algo",
+        "in": "query",
+        "description": "Signing algorithm to use",
+        "required": false,
+        "schema": {
+          "type": "string"
+        },
+        "example": "ecdsa"
+      }
+    ],
+    "pathParams": [
+      "requestId"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_tee_signature_requestid"
+  },
+  {
+    "id": "post_check_balance",
+    "method": "POST",
+    "path": "/api/check-balance",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "usage",
+    "description": "Check the account balance",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_check_balance"
+  },
+  {
+    "id": "get_subscription_v1_usage",
+    "method": "GET",
+    "path": "/api/subscription/v1/usage",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "usage",
+    "description": "Read subscription usage and routing advice",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_subscription_v1_usage"
+  },
+  {
+    "id": "get_v1_subscription_usage",
+    "method": "GET",
+    "path": "/api/v1/subscription/usage",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "usage",
+    "description": "Alias for inference-key subscription usage",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/subscription-usage",
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_subscription_usage"
+  },
+  {
+    "id": "get_v1_usage",
+    "method": "GET",
+    "path": "/api/v1/usage",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "usage",
+    "description": "Retrieve aggregate spend, request, and token usage for the authenticated API key, grouped by UTC day, model, or both.",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "from",
+        "in": "query",
+        "description": "UTC start date in YYYY-MM-DD format. Must be provided together with `to`.",
+        "required": false,
+        "schema": {
+          "type": "string",
+          "format": "date",
+          "example": "2026-05-01"
+        }
+      },
+      {
+        "name": "to",
+        "in": "query",
+        "description": "UTC end date in YYYY-MM-DD format, inclusive. Must be on or after `from` and cannot be in the future.",
+        "required": false,
+        "schema": {
+          "type": "string",
+          "format": "date",
+          "example": "2026-05-31"
+        }
+      },
+      {
+        "name": "group_by",
+        "in": "query",
+        "description": "Controls which aggregate arrays are returned. `model,day` is accepted as an alias for `day,model`.",
+        "required": false,
+        "schema": {
+          "type": "string",
+          "enum": [
+            "day",
+            "model",
+            "day,model",
+            "model,day"
+          ],
+          "default": "day,model",
+          "example": "day,model"
+        }
+      },
+      {
+        "name": "scope",
+        "in": "query",
+        "description": "Usage scope. `current_key` and `api_key` both return usage for the authenticated API key.",
+        "required": false,
+        "schema": {
+          "type": "string",
+          "enum": [
+            "current_key",
+            "api_key"
+          ],
+          "default": "current_key"
+        }
+      },
+      {
+        "name": "api_key_id",
+        "in": "query",
+        "description": "Optional current API key ID. Requests for another API key are rejected.",
+        "required": false,
+        "schema": {
+          "type": "integer",
+          "example": 123
+        }
+      }
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_usage"
+  },
+  {
+    "id": "get_v1_usage_requests_request_id",
+    "method": "GET",
+    "path": "/api/v1/usage/requests/{request_id}",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "usage",
+    "description": "Retrieve a recorded primary request charge",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "request_id",
+        "in": "path",
+        "required": true,
+        "description": "X-Request-ID captured from response headers before disconnect. Prefer omitting the incoming header so the server generates one. This is not an idempotency key: use a distinct ID for each inference execution, including retries; repeated IDs may return 409.",
+        "schema": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"
+        }
+      }
+    ],
+    "pathParams": [
+      "request_id"
+    ],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_v1_usage_requests_request_id"
+  },
+  {
+    "id": "post_generate_video",
+    "method": "POST",
+    "path": "/api/generate-video",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "video",
+    "description": "Generate videos using supported text-to-video, image-to-video, and video-to-video models. The response includes a runId and pending status; poll the status endpoint for completion.",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [
+      "application/json"
+    ],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_generate_video"
+  },
+  {
+    "id": "get_generate_video_content",
+    "method": "GET",
+    "path": "/api/generate-video/content",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "video",
+    "description": "Serves a video NanoGPT stores. Status responses read by the creating account (or through a statusUrl) return these URLs signed (expires, sig), good for 24 hours without an API key;",
+    "request": "none",
+    "response": "binary",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "video/mp4",
+      "video/webm"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "runId",
+        "in": "query",
+        "description": "Run ID returned from the POST /generate-video response",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "model",
+        "in": "query",
+        "description": "The model, as in the URL a status response returned",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "variant",
+        "in": "query",
+        "description": "video (default); for Sora 2 also thumbnail or spritesheet",
+        "required": false,
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "expires",
+        "in": "query",
+        "description": "Expiry (Unix seconds) of the signature a status response added",
+        "required": false,
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "sig",
+        "in": "query",
+        "description": "Signature a status response added; valid until expires",
+        "required": false,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_generate_video_content"
+  },
+  {
+    "id": "get_generate_video_recover",
+    "method": "GET",
+    "path": "/api/generate-video/recover",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "video",
+    "description": "Recover recent video generation runs for a user.",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "model",
+        "in": "query",
+        "description": "Optional model filter",
+        "required": false,
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "limit",
+        "in": "query",
+        "description": "Max results (default 10, max 50)",
+        "required": false,
+        "schema": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50
+        }
+      },
+      {
+        "name": "conversationUUID",
+        "in": "query",
+        "description": "Filter by conversation",
+        "required": false,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_generate_video_recover"
+  },
+  {
+    "id": "get_generate_video_status",
+    "method": "GET",
+    "path": "/api/generate-video/status",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "video",
+    "description": "Poll the status of a video generation request submitted via /generate-video. Returns normalized status and the final video URL on completion.",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "runId",
+        "in": "query",
+        "description": "Run ID returned from the POST /generate-video response",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "model",
+        "in": "query",
+        "description": "Model identifier used in the generation request (e.g., 'veo2-video')",
+        "required": false,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_generate_video_status"
+  },
+  {
+    "id": "get_v1_video_models",
+    "method": "GET",
+    "path": "/api/v1/video-models",
+    "origin": "api",
+    "auth": "none",
+    "group": "video",
+    "description": "List video model capabilities",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/endpoint/video-models",
+    "optionalAuth": true,
+    "pathParams": [],
+    "authHeaders": [],
+    "toolName": "get_v1_video_models"
+  },
+  {
+    "id": "get_video_status",
+    "method": "GET",
+    "path": "/api/video/status",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "video",
+    "description": "Unified video status endpoint that works across all video backends. Check the status of a video generation request and receive normalized status information. Only the account that ",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [
+      {
+        "name": "requestId",
+        "in": "query",
+        "description": "The unique request ID returned from any video generation endpoint",
+        "required": true,
+        "schema": {
+          "type": "string"
+        },
+        "example": "vid_m1abc123def456"
+      }
+    ],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "get_video_status"
+  },
+  {
+    "id": "post_voice_clone_minimax",
+    "method": "POST",
+    "path": "/api/voice-clone/minimax",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "voice",
+    "description": "Submit a MiniMax voice cloning job. Returns 202 with a runId. Use the status endpoint to poll until completion.",
+    "request": "multipart",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [
+      "multipart/form-data",
+      "application/json"
+    ],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_voice_clone_minimax"
+  },
+  {
+    "id": "post_voice_clone_minimax_status",
+    "method": "POST",
+    "path": "/api/voice-clone/minimax/status",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "voice",
+    "description": "Check the status of a MiniMax voice clone job.",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [
+      "application/json"
+    ],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_voice_clone_minimax_status"
+  },
+  {
+    "id": "post_voice_clone_qwen",
+    "method": "POST",
+    "path": "/api/voice-clone/qwen",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "voice",
+    "description": "Submit a Qwen voice cloning job (1.7B). Returns 202 with a runId. Use the status endpoint to poll until completion.",
+    "request": "multipart",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [
+      "multipart/form-data",
+      "application/json"
+    ],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_voice_clone_qwen"
+  },
+  {
+    "id": "post_voice_clone_qwen_status",
+    "method": "POST",
+    "path": "/api/voice-clone/qwen/status",
+    "origin": "api",
+    "auth": "apiKey",
+    "group": "voice",
+    "description": "Check the status of a Qwen voice clone job.",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/openapi.json",
+    "requestContentTypes": [
+      "application/json"
+    ],
+    "responseContentTypes": [
+      "application/json"
+    ],
+    "optionalAuth": false,
+    "parameters": [],
+    "pathParams": [],
+    "authHeaders": [
+      "Authorization: Bearer <inference API key>",
+      "x-api-key: <inference API key>"
+    ],
+    "toolName": "post_voice_clone_qwen_status"
+  },
+  {
+    "id": "delete_teams_teamUuid_webhook",
+    "method": "DELETE",
+    "path": "/api/teams/{teamUuid}/webhook",
+    "origin": "web",
+    "auth": "session",
+    "group": "webhooks",
+    "description": "Delete a team webhook",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/miscellaneous/webhooks",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "delete_teams_teamuuid_webhook"
+  },
+  {
+    "id": "get_teams_teamUuid_webhook",
+    "method": "GET",
+    "path": "/api/teams/{teamUuid}/webhook",
+    "origin": "web",
+    "auth": "session",
+    "group": "webhooks",
+    "description": "Read team webhook configuration",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/miscellaneous/webhooks",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "get_teams_teamuuid_webhook"
+  },
+  {
+    "id": "post_teams_teamUuid_webhook",
+    "method": "POST",
+    "path": "/api/teams/{teamUuid}/webhook",
+    "origin": "web",
+    "auth": "session",
+    "group": "webhooks",
+    "description": "Rotate team webhook signing secret",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/miscellaneous/webhooks",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "post_teams_teamuuid_webhook"
+  },
+  {
+    "id": "put_teams_teamUuid_webhook",
+    "method": "PUT",
+    "path": "/api/teams/{teamUuid}/webhook",
+    "origin": "web",
+    "auth": "session",
+    "group": "webhooks",
+    "description": "Set team webhook callback URL",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/miscellaneous/webhooks",
+    "pathParams": [
+      "teamUuid"
+    ],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "put_teams_teamuuid_webhook"
+  },
+  {
+    "id": "get_user_webhook_secret",
+    "method": "GET",
+    "path": "/api/user/webhook-secret",
+    "origin": "web",
+    "auth": "session",
+    "group": "webhooks",
+    "description": "Check whether a job webhook secret is configured",
+    "request": "none",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/miscellaneous/webhooks",
+    "pathParams": [],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "get_user_webhook_secret"
+  },
+  {
+    "id": "post_user_webhook_secret",
+    "method": "POST",
+    "path": "/api/user/webhook-secret",
+    "origin": "web",
+    "auth": "session",
+    "group": "webhooks",
+    "description": "Create or rotate the account job-webhook signing secret",
+    "request": "json",
+    "response": "json",
+    "source": "https://docs.nano-gpt.com/api-reference/miscellaneous/webhooks",
+    "pathParams": [],
+    "authHeaders": [
+      "Cookie"
+    ],
+    "toolName": "post_user_webhook_secret"
+  }
+]

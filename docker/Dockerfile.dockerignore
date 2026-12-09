@@ -1,0 +1,12 @@
+# Only production plugin files enter this Docker build context.
+# This file also ships in the runtime npm archive.
+**
+!index.ts
+!plugin.json
+!package.json
+!LICENSE
+!src/
+!src/**
+!docker/
+!docker/Dockerfile
+!docker/Dockerfile.dockerignore

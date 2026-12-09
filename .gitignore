@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.local
+*.tgz
+coverage/
+data/
+secrets/
+artifacts/

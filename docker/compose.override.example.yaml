@@ -1,0 +1,16 @@
+# Copy beside the FIRST Compose file of an EXISTING Hivekeep deployment.
+# Replace "hivekeep" if the existing service has a different name.
+# Compose resolves ./plugins/nanogpt relative to that first Compose file.
+services:
+  hivekeep:
+    volumes:
+      - type: bind
+        source: ./plugins/nanogpt
+        target: /app/plugins/nanogpt
+        read_only: true
+        bind:
+          create_host_path: false
+
+# No image, data-volume, port, command, or encryption-key replacement is needed.
+# Configure API credentials in Settings -> Plugins -> NanoGPT after enabling,
+# or add NANOGPT_* environment variables to the existing service deliberately.

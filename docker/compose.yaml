@@ -1,0 +1,30 @@
+# New installation only. For an existing Hivekeep deployment, use the mount-only
+# override example and preserve its existing data volume and encryption settings.
+name: hivekeep-nanogpt
+
+services:
+  hivekeep:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+      args:
+        HIVEKEEP_IMAGE: ${HIVEKEEP_IMAGE:-ghcr.io/marlburrow/hivekeep:1.10.0}
+    image: hivekeep-nanogpt:1.0.0
+    ports:
+      - "127.0.0.1:${PORT:-3000}:3000"
+    volumes:
+      - hivekeep-data:/app/data
+    environment:
+      PORT: "3000"
+      HOST: "0.0.0.0"
+      HIVEKEEP_DATA_DIR: /app/data
+      ENCRYPTION_KEY: ${ENCRYPTION_KEY:-}
+      LOG_LEVEL: ${LOG_LEVEL:-info}
+      NANOGPT_API_KEY: ${NANOGPT_API_KEY:-}
+      NANOGPT_MANAGEMENT_TOKEN: ${NANOGPT_MANAGEMENT_TOKEN:-}
+      NANOGPT_SESSION_TOKEN: ${NANOGPT_SESSION_TOKEN:-}
+      NANOGPT_BRIDGE_TOKEN: ${NANOGPT_BRIDGE_TOKEN:-}
+    restart: unless-stopped
+
+volumes:
+  hivekeep-data:

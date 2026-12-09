@@ -1,0 +1,66 @@
+{
+  "name": "hivekeep-plugin-nanogpt",
+  "version": "1.0.0",
+  "description": "NanoGPT native providers, complete documented API tools, and authenticated streaming API bridge for Hivekeep.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "hivekeep-plugin",
+    "hivekeep",
+    "nanogpt",
+    "docker",
+    "llm",
+    "multimodal"
+  ],
+  "main": "index.ts",
+  "exports": {
+    ".": "./index.ts",
+    "./client": "./src/client.ts",
+    "./api": "./src/api.ts",
+    "./endpoints": "./src/endpoints.ts"
+  },
+  "files": [
+    "index.ts",
+    "plugin.json",
+    "src",
+    "docs",
+    "docker",
+    "scripts",
+    "examples",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "tsconfig.json",
+    ".env.example"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "check": "npm run typecheck && npm test && npm run validate",
+    "validate": "node --import tsx scripts/validate.ts",
+    "smoke": "node --import tsx scripts/smoke.ts"
+  },
+  "peerDependencies": {
+    "@hivekeep/sdk": ">=0.13.0 <0.14.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@hivekeep/sdk": "file:vendor/hivekeep-sdk",
+    "@types/node": "24.10.0",
+    "ajv": "8.17.1",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3",
+    "zod": "4.3.6"
+  },
+  "peerDependenciesMeta": {
+    "@hivekeep/sdk": {
+      "optional": true
+    },
+    "zod": {
+      "optional": true
+    }
+  }
+}

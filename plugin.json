@@ -1,0 +1,26 @@
+{
+  "$schema": "https://unpkg.com/@hivekeep/sdk/schemas/plugin-manifest.schema.json",
+  "name": "nanogpt",
+  "displayName": "NanoGPT — Complete API",
+  "version": "1.0.0",
+  "description": "Six native NanoGPT providers, 277 documented API operations, advanced model options, and an authenticated streaming bridge.",
+  "main": "index.ts",
+  "hivekeep": ">=1.10.0 <2.0.0",
+  "license": "MIT",
+  "icon": "🐝",
+  "permissions": ["http:api.nano-gpt.com", "http:nano-gpt.com"],
+  "tags": ["nanogpt", "llm", "images", "video", "audio", "embeddings", "rerank", "search", "batch", "management"],
+  "config": {
+    "apiKey": {"type":"password","label":"NanoGPT API key","secret":true,"description":"Inference key. Optional here if supplied per provider or through NANOGPT_API_KEY. Tools and bridge use this shared key."},
+    "managementToken": {"type":"password","label":"Management token","secret":true,"description":"Optional scoped management token for usage, API keys and model presets. NANOGPT_MANAGEMENT_TOKEN is also supported."},
+    "sessionToken": {"type":"password","label":"NanoGPT session cookie","secret":true,"description":"Optional complete Cookie header from your own session for documented browser-session account routes. Use only for account features you need."},
+    "bridgeToken": {"type":"password","label":"API bridge access token","secret":true,"description":"Optional independent random token of at least 32 characters. Enables authenticated /api/plugin-hooks/nanogpt routes. Empty disables the bridge."},
+    "timeoutMs": {"type":"number","label":"Request timeout (milliseconds)","default":180000,"min":1000,"max":3600000,"step":1000,"description":"Includes response streaming. Increase for long reasoning, video, or batch retrieval."},
+    "maxRetries": {"type":"number","label":"Read request retries","default":2,"min":0,"max":5,"step":1,"description":"GET/HEAD only. Generation requests and all other mutations are never replayed automatically."},
+    "chatDefaultsJSON": {"type":"text","label":"Default chat options (JSON)","default":"{}","rows":8,"description":"Optional NanoGPT routing, caching, thinking, web search, structured output, sampling, memory and other supported controls. Provider defaults override these values."},
+    "toolsMode": {"type":"select","label":"Available agent tools","default":"all","options":["all","catalog","off"],"description":"all registers every named endpoint plus catalog/request. catalog registers two tools that can reach the entire API. Enable selected tools on each agent."},
+    "maxToolResultBytes": {"type":"number","label":"Maximum tool result bytes","default":4194304,"min":1024,"max":268435456,"step":1024,"description":"Bounded agent output size. The bridge and SDK support larger responses."},
+    "maxStreamEvents": {"type":"number","label":"Maximum events returned by a tool","default":10000,"min":1,"max":1000000,"step":1,"description":"Limits collected SSE tool results. Use the bridge or SDK for incremental streaming."},
+    "allowAccountWrites": {"type":"boolean","label":"Enable account changes","default":false,"description":"Allows key/preset changes, deposits, team membership, webhook settings, BYOK settings and authentication/key creation operations. Upstream credential scopes and owner checks still apply."}
+  }
+}
